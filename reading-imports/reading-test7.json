@@ -1,0 +1,3580 @@
+{
+  "source": "reading-test7",
+  "label": "閱讀 Test7",
+  "internal_group": 32,
+  "imported_on": "2026-12-01",
+  "photo_directory": "word/國際學村閱讀題庫/Test7",
+  "photo_directory_relative_to": "project_root",
+  "entries": [
+    {
+      "word": "cordially",
+      "pos": "adv.",
+      "zh": "誠摯地；熱誠地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 68.jpg",
+      "source_questions": "102",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 68.jpg",
+          "questions": "102"
+        }
+      ]
+    },
+    {
+      "word": "as of",
+      "pos": "prep. phr.",
+      "zh": "從……起（某個時間開始）",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 68.jpg",
+      "source_questions": "104",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 68.jpg",
+          "questions": "104"
+        }
+      ]
+    },
+    {
+      "word": "capable",
+      "pos": "adj.",
+      "zh": "有能力的；能幹的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 69.jpg",
+      "source_questions": "105",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 69.jpg",
+          "questions": "105"
+        }
+      ]
+    },
+    {
+      "word": "capableness",
+      "pos": "n.",
+      "zh": "能力；能幹",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 69.jpg",
+      "source_questions": "105",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 69.jpg",
+          "questions": "105"
+        }
+      ]
+    },
+    {
+      "word": "capably",
+      "pos": "adv.",
+      "zh": "能幹地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 69.jpg",
+      "source_questions": "105",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 69.jpg",
+          "questions": "105"
+        }
+      ]
+    },
+    {
+      "word": "regardless of",
+      "pos": "prep. phr.",
+      "zh": "不管；不顧",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 69.jpg",
+      "source_questions": "106",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 69.jpg",
+          "questions": "106"
+        }
+      ]
+    },
+    {
+      "word": "experience",
+      "pos": "v.",
+      "zh": "經歷；遭受",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 69.jpg",
+      "source_questions": "107",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 69.jpg",
+          "questions": "107"
+        }
+      ]
+    },
+    {
+      "word": "retiree",
+      "pos": "n.",
+      "zh": "退休者",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 69.jpg",
+      "source_questions": "107",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 69.jpg",
+          "questions": "107"
+        }
+      ]
+    },
+    {
+      "word": "procession",
+      "pos": "n.",
+      "zh": "行進隊伍",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 70.jpg",
+      "source_questions": "110",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 70.jpg",
+          "questions": "110"
+        }
+      ]
+    },
+    {
+      "word": "processing",
+      "pos": "n.",
+      "zh": "加工；處理",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 70.jpg",
+      "source_questions": "110",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 70.jpg",
+          "questions": "110"
+        }
+      ]
+    },
+    {
+      "word": "deeply divided",
+      "pos": "phr.",
+      "zh": "嚴重分裂的；意見非常分歧的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 70.jpg",
+      "source_questions": "112",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 70.jpg",
+          "questions": "112"
+        }
+      ]
+    },
+    {
+      "word": "mayoral",
+      "pos": "adj.",
+      "zh": "市長的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 70.jpg",
+      "source_questions": "112",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 70.jpg",
+          "questions": "112"
+        }
+      ]
+    },
+    {
+      "word": "conflict",
+      "pos": "n.",
+      "zh": "衝突",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 71.jpg",
+      "source_questions": "113",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 71.jpg",
+          "questions": "113"
+        }
+      ]
+    },
+    {
+      "word": "attentive",
+      "pos": "adj.",
+      "zh": "關心的；專注的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 71.jpg",
+      "source_questions": "114",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 71.jpg",
+          "questions": "114"
+        }
+      ]
+    },
+    {
+      "word": "intelligent",
+      "pos": "adj.",
+      "zh": "聰明的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 71.jpg",
+      "source_questions": "114",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 71.jpg",
+          "questions": "114"
+        }
+      ]
+    },
+    {
+      "word": "now that",
+      "pos": "conj.",
+      "zh": "既然；因為",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 71.jpg",
+      "source_questions": "115",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 71.jpg",
+          "questions": "115"
+        }
+      ]
+    },
+    {
+      "word": "broadcast",
+      "pos": "n.",
+      "zh": "廣播",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 71.jpg",
+      "source_questions": "116",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 71.jpg",
+          "questions": "116"
+        }
+      ]
+    },
+    {
+      "word": "vision",
+      "pos": "n.",
+      "zh": "願景；遠景",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 72.jpg",
+      "source_questions": "118",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 72.jpg",
+          "questions": "118"
+        }
+      ]
+    },
+    {
+      "word": "assuredly",
+      "pos": "adv.",
+      "zh": "自信地；確實地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 72.jpg",
+      "source_questions": "118",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 72.jpg",
+          "questions": "118"
+        }
+      ]
+    },
+    {
+      "word": "assurance",
+      "pos": "n.",
+      "zh": "保證",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 72.jpg",
+      "source_questions": "118",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 72.jpg",
+          "questions": "118"
+        }
+      ]
+    },
+    {
+      "word": "exceptional",
+      "pos": "adj.",
+      "zh": "優秀的；非凡的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 72.jpg",
+      "source_questions": "120",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 72.jpg",
+          "questions": "120"
+        }
+      ]
+    },
+    {
+      "word": "worth",
+      "pos": "adj.",
+      "zh": "值得……的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 72.jpg",
+      "source_questions": "120",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 72.jpg",
+          "questions": "120"
+        }
+      ]
+    },
+    {
+      "word": "diminish",
+      "pos": "v.",
+      "zh": "減少；縮減",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "121",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "121"
+        }
+      ]
+    },
+    {
+      "word": "evident",
+      "pos": "adj.",
+      "zh": "明顯的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "122",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "122"
+        }
+      ]
+    },
+    {
+      "word": "discomfort",
+      "pos": "n.",
+      "zh": "不安；不適",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "122",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "122"
+        }
+      ]
+    },
+    {
+      "word": "evidently",
+      "pos": "adv.",
+      "zh": "明顯地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "122",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "122"
+        }
+      ]
+    },
+    {
+      "word": "evidence",
+      "pos": "n./v.",
+      "zh": "證據；證明",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "122",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "122"
+        }
+      ]
+    },
+    {
+      "word": "thoroughly",
+      "pos": "adv.",
+      "zh": "徹底地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "123",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "123"
+        }
+      ]
+    },
+    {
+      "word": "instinctively",
+      "pos": "adv.",
+      "zh": "本能地；直覺地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "123",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "123"
+        }
+      ]
+    },
+    {
+      "word": "abstractly",
+      "pos": "adv.",
+      "zh": "抽象地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "123",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "123"
+        }
+      ]
+    },
+    {
+      "word": "effortless",
+      "pos": "adj.",
+      "zh": "不費力的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "124",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "124"
+        }
+      ]
+    },
+    {
+      "word": "movement",
+      "pos": "n.",
+      "zh": "動作；移動",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "124",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "124"
+        }
+      ]
+    },
+    {
+      "word": "effort",
+      "pos": "n.",
+      "zh": "努力",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "124",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "124"
+        }
+      ]
+    },
+    {
+      "word": "effortlessly",
+      "pos": "adv.",
+      "zh": "不費力地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 73.jpg",
+      "source_questions": "124",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 73.jpg",
+          "questions": "124"
+        }
+      ]
+    },
+    {
+      "word": "aquarium",
+      "pos": "n.",
+      "zh": "水族館",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 74.jpg",
+      "source_questions": "126",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 74.jpg",
+          "questions": "126"
+        }
+      ]
+    },
+    {
+      "word": "oblige",
+      "pos": "v.",
+      "zh": "強迫；迫使",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 74.jpg",
+      "source_questions": "126",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 74.jpg",
+          "questions": "126"
+        }
+      ]
+    },
+    {
+      "word": "revolve",
+      "pos": "v.",
+      "zh": "旋轉",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 74.jpg",
+      "source_questions": "126",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 74.jpg",
+          "questions": "126"
+        }
+      ]
+    },
+    {
+      "word": "aim",
+      "pos": "v.",
+      "zh": "以……為目標",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 74.jpg",
+      "source_questions": "126",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 74.jpg",
+          "questions": "126"
+        }
+      ]
+    },
+    {
+      "word": "filtration",
+      "pos": "n.",
+      "zh": "過濾",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 74.jpg",
+      "source_questions": "126",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 74.jpg",
+          "questions": "126"
+        }
+      ]
+    },
+    {
+      "word": "be contrary to",
+      "pos": "phr.",
+      "zh": "和……相反；違反",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 74.jpg",
+      "source_questions": "127",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 74.jpg",
+          "questions": "127"
+        }
+      ]
+    },
+    {
+      "word": "contrary",
+      "pos": "adj.",
+      "zh": "相反的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 74.jpg",
+      "source_questions": "127",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 74.jpg",
+          "questions": "127"
+        }
+      ]
+    },
+    {
+      "word": "reverse",
+      "pos": "v./adj.",
+      "zh": "逆轉；相反的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 74.jpg",
+      "source_questions": "127",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 74.jpg",
+          "questions": "127"
+        },
+        {
+          "photo": "預設資料夾 - 89.jpg",
+          "questions": "156-158"
+        }
+      ]
+    },
+    {
+      "word": "negative",
+      "pos": "adj.",
+      "zh": "負面的；否定的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 74.jpg",
+      "source_questions": "127",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 74.jpg",
+          "questions": "127"
+        }
+      ]
+    },
+    {
+      "word": "disagreement",
+      "pos": "n.",
+      "zh": "不一致；意見不合",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 75.jpg",
+      "source_questions": "130",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 75.jpg",
+          "questions": "130"
+        }
+      ]
+    },
+    {
+      "word": "apartment complex",
+      "pos": "phr.",
+      "zh": "公寓社區",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 75.jpg",
+      "source_questions": "130",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 75.jpg",
+          "questions": "130"
+        }
+      ]
+    },
+    {
+      "word": "portion",
+      "pos": "n.",
+      "zh": "部分",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 76.jpg",
+      "source_questions": "131-134",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 76.jpg",
+          "questions": "131-134"
+        }
+      ]
+    },
+    {
+      "word": "separate",
+      "pos": "adj.",
+      "zh": "分別的；分開的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 76.jpg",
+      "source_questions": "131-134",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 76.jpg",
+          "questions": "131-134"
+        }
+      ]
+    },
+    {
+      "word": "reassure",
+      "pos": "v.",
+      "zh": "使放心；使安心",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 77.jpg",
+      "source_questions": "131",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 77.jpg",
+          "questions": "131"
+        }
+      ]
+    },
+    {
+      "word": "in all",
+      "pos": "phr.",
+      "zh": "總共",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 77.jpg",
+      "source_questions": "132",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 77.jpg",
+          "questions": "132"
+        }
+      ]
+    },
+    {
+      "word": "then again",
+      "pos": "phr.",
+      "zh": "但另一方面；不過話說回來",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 77.jpg",
+      "source_questions": "132",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 77.jpg",
+          "questions": "132"
+        }
+      ]
+    },
+    {
+      "word": "even so",
+      "pos": "phr.",
+      "zh": "儘管如此",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 77.jpg",
+      "source_questions": "132",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 77.jpg",
+          "questions": "132"
+        }
+      ]
+    },
+    {
+      "word": "to repeat",
+      "pos": "phr.",
+      "zh": "再次重申",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 77.jpg",
+      "source_questions": "132",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 77.jpg",
+          "questions": "132"
+        }
+      ]
+    },
+    {
+      "word": "later",
+      "pos": "adv.",
+      "zh": "之後；稍後",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 77.jpg",
+      "source_questions": "134",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 77.jpg",
+          "questions": "134"
+        }
+      ]
+    },
+    {
+      "word": "meanwhile",
+      "pos": "adv.",
+      "zh": "同時；在此期間",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 77.jpg",
+      "source_questions": "134",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 77.jpg",
+          "questions": "134"
+        }
+      ]
+    },
+    {
+      "word": "cinema",
+      "pos": "n.",
+      "zh": "電影院",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 78.jpg",
+      "source_questions": "135-138",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 78.jpg",
+          "questions": "135-138"
+        }
+      ]
+    },
+    {
+      "word": "documentary",
+      "pos": "n.",
+      "zh": "紀錄片",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 78.jpg",
+      "source_questions": "135-138",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 78.jpg",
+          "questions": "135-138"
+        }
+      ]
+    },
+    {
+      "word": "account",
+      "pos": "n.",
+      "zh": "記述；報導",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 78.jpg",
+      "source_questions": "135-138",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 78.jpg",
+          "questions": "135-138"
+        }
+      ]
+    },
+    {
+      "word": "extensive",
+      "pos": "adj.",
+      "zh": "廣闊的；大範圍的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 79.jpg",
+      "source_questions": "137",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 79.jpg",
+          "questions": "137"
+        }
+      ]
+    },
+    {
+      "word": "concise",
+      "pos": "adj.",
+      "zh": "簡潔的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 79.jpg",
+      "source_questions": "137",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 79.jpg",
+          "questions": "137"
+        }
+      ]
+    },
+    {
+      "word": "responsibly",
+      "pos": "adv.",
+      "zh": "負責地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 79.jpg",
+      "source_questions": "138",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 79.jpg",
+          "questions": "138"
+        }
+      ]
+    },
+    {
+      "word": "appreciate",
+      "pos": "v.",
+      "zh": "感謝；欣賞",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 80.jpg",
+      "source_questions": "139-142",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 80.jpg",
+          "questions": "139-142"
+        }
+      ]
+    },
+    {
+      "word": "handy",
+      "pos": "adj.",
+      "zh": "在手邊的；方便使用的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 80.jpg",
+      "source_questions": "139-142",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 80.jpg",
+          "questions": "139-142"
+        }
+      ]
+    },
+    {
+      "word": "due",
+      "pos": "adj.",
+      "zh": "到期的；應付的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 81.jpg",
+      "source_questions": "140",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 81.jpg",
+          "questions": "140"
+        }
+      ]
+    },
+    {
+      "word": "lost",
+      "pos": "adj.",
+      "zh": "失去的；遺失的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 81.jpg",
+      "source_questions": "140",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 81.jpg",
+          "questions": "140"
+        }
+      ]
+    },
+    {
+      "word": "wire transfer",
+      "pos": "phr.",
+      "zh": "電匯",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 81.jpg",
+      "source_questions": "141",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 81.jpg",
+          "questions": "141"
+        }
+      ]
+    },
+    {
+      "word": "commercial",
+      "pos": "n./adj.",
+      "zh": "廣告；商業的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 82.jpg",
+      "source_questions": "143-146",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 82.jpg",
+          "questions": "143-146"
+        }
+      ]
+    },
+    {
+      "word": "cooperation",
+      "pos": "n.",
+      "zh": "合作；協力",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 82.jpg",
+      "source_questions": "143-146",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 82.jpg",
+          "questions": "143-146"
+        }
+      ]
+    },
+    {
+      "word": "vital",
+      "pos": "adj.",
+      "zh": "至關重要的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 82.jpg",
+      "source_questions": "143-146",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 82.jpg",
+          "questions": "143-146"
+        }
+      ]
+    },
+    {
+      "word": "figure out",
+      "pos": "phr.",
+      "zh": "想出；弄清楚",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 82.jpg",
+      "source_questions": "143-146",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 82.jpg",
+          "questions": "143-146"
+        }
+      ]
+    },
+    {
+      "word": "spread",
+      "pos": "n.",
+      "zh": "（報章雜誌的）全版廣告；跨頁廣告",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 83.jpg",
+      "source_questions": "145",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 83.jpg",
+          "questions": "145"
+        }
+      ]
+    },
+    {
+      "word": "comment",
+      "pos": "v.",
+      "zh": "發表意見；評論",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 84.jpg",
+      "source_questions": "147",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 84.jpg",
+          "questions": "147"
+        }
+      ]
+    },
+    {
+      "word": "procedure",
+      "pos": "n.",
+      "zh": "程序",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 84.jpg",
+      "source_questions": "147",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 84.jpg",
+          "questions": "147"
+        }
+      ]
+    },
+    {
+      "word": "country music",
+      "pos": "phr.",
+      "zh": "鄉村音樂",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149-150",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149-150"
+        }
+      ]
+    },
+    {
+      "word": "baseball team",
+      "pos": "phr.",
+      "zh": "棒球隊",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149-150",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149-150"
+        }
+      ]
+    },
+    {
+      "word": "album",
+      "pos": "n.",
+      "zh": "專輯",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149-150",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149-150"
+        }
+      ]
+    },
+    {
+      "word": "first pitch",
+      "pos": "phr.",
+      "zh": "（棒球）開球；第一球",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149-150",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149-150"
+        }
+      ]
+    },
+    {
+      "word": "fame",
+      "pos": "n.",
+      "zh": "名聲",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149-150",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149-150"
+        }
+      ]
+    },
+    {
+      "word": "make a debut",
+      "pos": "phr.",
+      "zh": "出道；首次登場",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149-150",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149-150"
+        }
+      ]
+    },
+    {
+      "word": "acting",
+      "pos": "n.",
+      "zh": "演戲",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149-150",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149-150"
+        }
+      ]
+    },
+    {
+      "word": "enjoy oneself",
+      "pos": "phr.",
+      "zh": "玩得開心",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149-150",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149-150"
+        }
+      ]
+    },
+    {
+      "word": "league",
+      "pos": "n.",
+      "zh": "聯盟",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149"
+        }
+      ]
+    },
+    {
+      "word": "admission",
+      "pos": "n.",
+      "zh": "准許進入；入場",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149"
+        }
+      ]
+    },
+    {
+      "word": "premiere",
+      "pos": "n.",
+      "zh": "首映",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "149",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "149"
+        }
+      ]
+    },
+    {
+      "word": "on a regular basis",
+      "pos": "phr.",
+      "zh": "定期地",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 85.jpg",
+      "source_questions": "150",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 85.jpg",
+          "questions": "150"
+        }
+      ]
+    },
+    {
+      "word": "growing",
+      "pos": "n.",
+      "zh": "種植；成長",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 86.jpg",
+      "source_questions": "151-153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 86.jpg",
+          "questions": "151-153"
+        }
+      ]
+    },
+    {
+      "word": "plot",
+      "pos": "n.",
+      "zh": "（土地）一小塊",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 86.jpg",
+      "source_questions": "151-153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 86.jpg",
+          "questions": "151-153"
+        }
+      ]
+    },
+    {
+      "word": "weeding",
+      "pos": "n.",
+      "zh": "除草",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 86.jpg",
+      "source_questions": "151-153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 86.jpg",
+          "questions": "151-153"
+        }
+      ]
+    },
+    {
+      "word": "harvesting",
+      "pos": "n.",
+      "zh": "收穫；收成",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 86.jpg",
+      "source_questions": "151-153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 86.jpg",
+          "questions": "151-153"
+        }
+      ]
+    },
+    {
+      "word": "grant",
+      "pos": "v.",
+      "zh": "同意；給予",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 86.jpg",
+      "source_questions": "151-153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 86.jpg",
+          "questions": "151-153"
+        }
+      ]
+    },
+    {
+      "word": "consent",
+      "pos": "n.",
+      "zh": "同意",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 86.jpg",
+      "source_questions": "151-153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 86.jpg",
+          "questions": "151-153"
+        }
+      ]
+    },
+    {
+      "word": "plant",
+      "pos": "v.",
+      "zh": "種植",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 86.jpg",
+      "source_questions": "151-153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 86.jpg",
+          "questions": "151-153"
+        }
+      ]
+    },
+    {
+      "word": "shade",
+      "pos": "v.",
+      "zh": "遮蔽；遮蔭",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 86.jpg",
+      "source_questions": "151-153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 86.jpg",
+          "questions": "151-153"
+        }
+      ]
+    },
+    {
+      "word": "shed",
+      "pos": "n.",
+      "zh": "（存放物品的）小屋",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 86.jpg",
+      "source_questions": "151-153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 86.jpg",
+          "questions": "151-153"
+        }
+      ]
+    },
+    {
+      "word": "necessary supplies",
+      "pos": "phr.",
+      "zh": "必要的用品",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 87.jpg",
+      "source_questions": "153",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 87.jpg",
+          "questions": "153"
+        }
+      ]
+    },
+    {
+      "word": "fairly well",
+      "pos": "phr.",
+      "zh": "相當好地；頗好",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 88.jpg",
+      "source_questions": "154-155",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 88.jpg",
+          "questions": "154-155"
+        }
+      ]
+    },
+    {
+      "word": "sketch",
+      "pos": "n.",
+      "zh": "草圖",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 88.jpg",
+      "source_questions": "154-155",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 88.jpg",
+          "questions": "154-155"
+        }
+      ]
+    },
+    {
+      "word": "character",
+      "pos": "n.",
+      "zh": "角色",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 88.jpg",
+      "source_questions": "154-155",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 88.jpg",
+          "questions": "154-155"
+        }
+      ]
+    },
+    {
+      "word": "inclined",
+      "pos": "adj.",
+      "zh": "傾向於……的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 88.jpg",
+      "source_questions": "154-155",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 88.jpg",
+          "questions": "154-155"
+        }
+      ]
+    },
+    {
+      "word": "mascot",
+      "pos": "n.",
+      "zh": "吉祥物",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 88.jpg",
+      "source_questions": "154-155",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 88.jpg",
+          "questions": "154-155"
+        }
+      ]
+    },
+    {
+      "word": "interpret",
+      "pos": "v.",
+      "zh": "詮釋；演繹",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 88.jpg",
+      "source_questions": "154-155",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 88.jpg",
+          "questions": "154-155"
+        }
+      ]
+    },
+    {
+      "word": "state-owned",
+      "pos": "adj.",
+      "zh": "國營的；國有的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 89.jpg",
+      "source_questions": "156-158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 89.jpg",
+          "questions": "156-158"
+        }
+      ]
+    },
+    {
+      "word": "diesel-powered train",
+      "pos": "phr.",
+      "zh": "柴油動力列車",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 89.jpg",
+      "source_questions": "156-158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 89.jpg",
+          "questions": "156-158"
+        }
+      ]
+    },
+    {
+      "word": "takeover",
+      "pos": "n.",
+      "zh": "（企業）收購",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 89.jpg",
+      "source_questions": "156-158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 89.jpg",
+          "questions": "156-158"
+        }
+      ]
+    },
+    {
+      "word": "venture",
+      "pos": "v.",
+      "zh": "冒險；大膽行事",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 89.jpg",
+      "source_questions": "156-158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 89.jpg",
+          "questions": "156-158"
+        }
+      ]
+    },
+    {
+      "word": "tendency",
+      "pos": "n.",
+      "zh": "傾向；趨勢",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 89.jpg",
+      "source_questions": "156-158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 89.jpg",
+          "questions": "156-158"
+        }
+      ]
+    },
+    {
+      "word": "take advantage of",
+      "pos": "phr.",
+      "zh": "利用",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 89.jpg",
+      "source_questions": "156-158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 89.jpg",
+          "questions": "156-158"
+        }
+      ]
+    },
+    {
+      "word": "heritage",
+      "pos": "n.",
+      "zh": "遺產；文化遺產",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 89.jpg",
+      "source_questions": "156-158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 89.jpg",
+          "questions": "156-158"
+        }
+      ]
+    },
+    {
+      "word": "landscape",
+      "pos": "n.",
+      "zh": "風景；景觀",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 90.jpg",
+      "source_questions": "158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 90.jpg",
+          "questions": "158"
+        }
+      ]
+    },
+    {
+      "word": "leisurely",
+      "pos": "adj.",
+      "zh": "悠閒的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 90.jpg",
+      "source_questions": "158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 90.jpg",
+          "questions": "158"
+        }
+      ]
+    },
+    {
+      "word": "pace",
+      "pos": "n.",
+      "zh": "步調；步伐",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 90.jpg",
+      "source_questions": "158",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 90.jpg",
+          "questions": "158"
+        }
+      ]
+    },
+    {
+      "word": "conserve",
+      "pos": "v.",
+      "zh": "節約；保存",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 92.jpg",
+      "source_questions": "161-164",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 92.jpg",
+          "questions": "161-164"
+        }
+      ]
+    },
+    {
+      "word": "ecologist",
+      "pos": "n.",
+      "zh": "生態學家",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 92.jpg",
+      "source_questions": "161-164",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 92.jpg",
+          "questions": "161-164"
+        }
+      ]
+    },
+    {
+      "word": "conservation",
+      "pos": "n.",
+      "zh": "節約；保存",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 92.jpg",
+      "source_questions": "161-164",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 92.jpg",
+          "questions": "161-164"
+        }
+      ]
+    },
+    {
+      "word": "preserve",
+      "pos": "v.",
+      "zh": "保存；保護",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 92.jpg",
+      "source_questions": "161-164",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 92.jpg",
+          "questions": "161-164"
+        }
+      ]
+    },
+    {
+      "word": "respected",
+      "pos": "adj.",
+      "zh": "受尊重的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 92.jpg",
+      "source_questions": "161-164",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 92.jpg",
+          "questions": "161-164"
+        }
+      ]
+    },
+    {
+      "word": "cut",
+      "pos": "v.",
+      "zh": "減少",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 92.jpg",
+      "source_questions": "161-164",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 92.jpg",
+          "questions": "161-164"
+        }
+      ]
+    },
+    {
+      "word": "planet",
+      "pos": "n.",
+      "zh": "星球；地球",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 92.jpg",
+      "source_questions": "161-164",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 92.jpg",
+          "questions": "161-164"
+        }
+      ]
+    },
+    {
+      "word": "be pleased with",
+      "pos": "phr.",
+      "zh": "對……滿意",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 95.jpg",
+      "source_questions": "165-167",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 95.jpg",
+          "questions": "165-167"
+        }
+      ]
+    },
+    {
+      "word": "advance",
+      "pos": "adj./n.",
+      "zh": "事先的；前進；進展",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 95.jpg",
+      "source_questions": "165-167",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 95.jpg",
+          "questions": "165-167"
+        }
+      ]
+    },
+    {
+      "word": "any thoughts",
+      "pos": "phr.",
+      "zh": "有什麼想法或意見嗎",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 97.jpg",
+      "source_questions": "168-171",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 97.jpg",
+          "questions": "168-171"
+        }
+      ]
+    },
+    {
+      "word": "turn around",
+      "pos": "phr.",
+      "zh": "扭轉（情況）",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 97.jpg",
+      "source_questions": "168-171",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 97.jpg",
+          "questions": "168-171"
+        }
+      ]
+    },
+    {
+      "word": "collaborate with",
+      "pos": "phr.",
+      "zh": "和……合作",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 97.jpg",
+      "source_questions": "168-171",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 97.jpg",
+          "questions": "168-171"
+        }
+      ]
+    },
+    {
+      "word": "turn down",
+      "pos": "phr.",
+      "zh": "拒絕",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 97.jpg",
+      "source_questions": "168-171",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 97.jpg",
+          "questions": "168-171"
+        }
+      ]
+    },
+    {
+      "word": "solicit",
+      "pos": "v.",
+      "zh": "請求；徵求",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 97.jpg",
+      "source_questions": "168",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 97.jpg",
+          "questions": "168"
+        }
+      ]
+    },
+    {
+      "word": "come up with",
+      "pos": "phr.",
+      "zh": "想出；提出",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 98.jpg",
+      "source_questions": "171",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 98.jpg",
+          "questions": "171"
+        }
+      ]
+    },
+    {
+      "word": "private",
+      "pos": "adj.",
+      "zh": "非公開的；私人的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 99.jpg",
+      "source_questions": "172-175",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 99.jpg",
+          "questions": "172-175"
+        }
+      ]
+    },
+    {
+      "word": "hands-on",
+      "pos": "adj.",
+      "zh": "實際操作的",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 99.jpg",
+      "source_questions": "172-175",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 99.jpg",
+          "questions": "172-175"
+        }
+      ]
+    },
+    {
+      "word": "draw",
+      "pos": "n.",
+      "zh": "抽獎活動",
+      "day": 32,
+      "source": "reading-test7",
+      "source_label": "閱讀 Test7",
+      "source_photo": "預設資料夾 - 99.jpg",
+      "source_questions": "172-175",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 99.jpg",
+          "questions": "172-175"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "預設資料夾 - 68.jpg",
+      "sha256": "5c50dd915d100e9c13ad0c138773f47d1c0500407673c30b83a4f54bb95e6a4e",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "cordially",
+          "pos": "adv.",
+          "zh": "誠摯地；熱誠地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 68.jpg",
+          "source_questions": "102"
+        },
+        {
+          "word": "as of",
+          "pos": "prep. phr.",
+          "zh": "從……起（某個時間開始）",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 68.jpg",
+          "source_questions": "104"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 69.jpg",
+      "sha256": "ada44334988815b884eafabeac990c8fe530c41a71415d883056453308eee809",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "capable",
+          "pos": "adj.",
+          "zh": "有能力的；能幹的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 69.jpg",
+          "source_questions": "105"
+        },
+        {
+          "word": "capableness",
+          "pos": "n.",
+          "zh": "能力；能幹",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 69.jpg",
+          "source_questions": "105"
+        },
+        {
+          "word": "capably",
+          "pos": "adv.",
+          "zh": "能幹地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 69.jpg",
+          "source_questions": "105"
+        },
+        {
+          "word": "regardless of",
+          "pos": "prep. phr.",
+          "zh": "不管；不顧",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 69.jpg",
+          "source_questions": "106"
+        },
+        {
+          "word": "experience",
+          "pos": "v.",
+          "zh": "經歷；遭受",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 69.jpg",
+          "source_questions": "107"
+        },
+        {
+          "word": "retiree",
+          "pos": "n.",
+          "zh": "退休者",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 69.jpg",
+          "source_questions": "107"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 70.jpg",
+      "sha256": "0275ecbd072f8e1d203e341e6ce0579fd2e3160b32ed8e6ac78abf15fb010993",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "procession",
+          "pos": "n.",
+          "zh": "行進隊伍",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 70.jpg",
+          "source_questions": "110"
+        },
+        {
+          "word": "processing",
+          "pos": "n.",
+          "zh": "加工；處理",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 70.jpg",
+          "source_questions": "110"
+        },
+        {
+          "word": "deeply divided",
+          "pos": "phr.",
+          "zh": "嚴重分裂的；意見非常分歧的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 70.jpg",
+          "source_questions": "112"
+        },
+        {
+          "word": "mayoral",
+          "pos": "adj.",
+          "zh": "市長的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 70.jpg",
+          "source_questions": "112"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 71.jpg",
+      "sha256": "47e0c3a73c270b86ae703f8ab4cda0af8130e811987dcfd1052b196d44140a6b",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "conflict",
+          "pos": "n.",
+          "zh": "衝突",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 71.jpg",
+          "source_questions": "113"
+        },
+        {
+          "word": "attentive",
+          "pos": "adj.",
+          "zh": "關心的；專注的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 71.jpg",
+          "source_questions": "114"
+        },
+        {
+          "word": "intelligent",
+          "pos": "adj.",
+          "zh": "聰明的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 71.jpg",
+          "source_questions": "114"
+        },
+        {
+          "word": "now that",
+          "pos": "conj.",
+          "zh": "既然；因為",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 71.jpg",
+          "source_questions": "115"
+        },
+        {
+          "word": "broadcast",
+          "pos": "n.",
+          "zh": "廣播",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 71.jpg",
+          "source_questions": "116"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 72.jpg",
+      "sha256": "858d31ed672096ad47c8c1bd2ff9e324577def2e9bdc4fe665901460c33db1c7",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "vision",
+          "pos": "n.",
+          "zh": "願景；遠景",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 72.jpg",
+          "source_questions": "118"
+        },
+        {
+          "word": "assuredly",
+          "pos": "adv.",
+          "zh": "自信地；確實地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 72.jpg",
+          "source_questions": "118"
+        },
+        {
+          "word": "assurance",
+          "pos": "n.",
+          "zh": "保證",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 72.jpg",
+          "source_questions": "118"
+        },
+        {
+          "word": "exceptional",
+          "pos": "adj.",
+          "zh": "優秀的；非凡的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 72.jpg",
+          "source_questions": "120"
+        },
+        {
+          "word": "worth",
+          "pos": "adj.",
+          "zh": "值得……的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 72.jpg",
+          "source_questions": "120"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 73.jpg",
+      "sha256": "f124466cd1cee4612a7ba9db3665b20c7440de1ae9c02419f4a507c5f0e6f1ce",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "diminish",
+          "pos": "v.",
+          "zh": "減少；縮減",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "121"
+        },
+        {
+          "word": "evident",
+          "pos": "adj.",
+          "zh": "明顯的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "122"
+        },
+        {
+          "word": "discomfort",
+          "pos": "n.",
+          "zh": "不安；不適",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "122"
+        },
+        {
+          "word": "evidently",
+          "pos": "adv.",
+          "zh": "明顯地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "122"
+        },
+        {
+          "word": "evidence",
+          "pos": "n./v.",
+          "zh": "證據；證明",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "122"
+        },
+        {
+          "word": "thoroughly",
+          "pos": "adv.",
+          "zh": "徹底地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "123"
+        },
+        {
+          "word": "instinctively",
+          "pos": "adv.",
+          "zh": "本能地；直覺地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "123"
+        },
+        {
+          "word": "abstractly",
+          "pos": "adv.",
+          "zh": "抽象地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "123"
+        },
+        {
+          "word": "effortless",
+          "pos": "adj.",
+          "zh": "不費力的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "124"
+        },
+        {
+          "word": "movement",
+          "pos": "n.",
+          "zh": "動作；移動",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "124"
+        },
+        {
+          "word": "effort",
+          "pos": "n.",
+          "zh": "努力",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "124"
+        },
+        {
+          "word": "effortlessly",
+          "pos": "adv.",
+          "zh": "不費力地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 73.jpg",
+          "source_questions": "124"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 74.jpg",
+      "sha256": "12a331a365a30e9d9ab27447b16abccc8d706a9df4f168ace4d28c2dc7027278",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "aquarium",
+          "pos": "n.",
+          "zh": "水族館",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 74.jpg",
+          "source_questions": "126"
+        },
+        {
+          "word": "oblige",
+          "pos": "v.",
+          "zh": "強迫；迫使",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 74.jpg",
+          "source_questions": "126"
+        },
+        {
+          "word": "revolve",
+          "pos": "v.",
+          "zh": "旋轉",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 74.jpg",
+          "source_questions": "126"
+        },
+        {
+          "word": "aim",
+          "pos": "v.",
+          "zh": "以……為目標",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 74.jpg",
+          "source_questions": "126"
+        },
+        {
+          "word": "filtration",
+          "pos": "n.",
+          "zh": "過濾",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 74.jpg",
+          "source_questions": "126"
+        },
+        {
+          "word": "be contrary to",
+          "pos": "phr.",
+          "zh": "和……相反；違反",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 74.jpg",
+          "source_questions": "127"
+        },
+        {
+          "word": "contrary",
+          "pos": "adj.",
+          "zh": "相反的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 74.jpg",
+          "source_questions": "127"
+        },
+        {
+          "word": "reverse",
+          "pos": "adj.",
+          "zh": "相反的；反向的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 74.jpg",
+          "source_questions": "127"
+        },
+        {
+          "word": "negative",
+          "pos": "adj.",
+          "zh": "負面的；否定的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 74.jpg",
+          "source_questions": "127"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 75.jpg",
+      "sha256": "7d905c72c4b5e49ae7c7f9a7cdfd410a26b0ee9c229cdf5b84a436081a61d3f4",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "disagreement",
+          "pos": "n.",
+          "zh": "不一致；意見不合",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 75.jpg",
+          "source_questions": "130"
+        },
+        {
+          "word": "apartment complex",
+          "pos": "phr.",
+          "zh": "公寓社區",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 75.jpg",
+          "source_questions": "130"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 76.jpg",
+      "sha256": "ca58ba753b069b8e361c02de999720080476c5b30c3461c66f43e2e26d2aa849",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "portion",
+          "pos": "n.",
+          "zh": "部分",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 76.jpg",
+          "source_questions": "131-134"
+        },
+        {
+          "word": "separate",
+          "pos": "adj.",
+          "zh": "分別的；分開的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 76.jpg",
+          "source_questions": "131-134"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 77.jpg",
+      "sha256": "cb19d1b418bb78ce627bc543c12d9dab1d4df86ee6b95582c0b50d91a5ef7548",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "reassure",
+          "pos": "v.",
+          "zh": "使放心；使安心",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 77.jpg",
+          "source_questions": "131"
+        },
+        {
+          "word": "in all",
+          "pos": "phr.",
+          "zh": "總共",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 77.jpg",
+          "source_questions": "132"
+        },
+        {
+          "word": "then again",
+          "pos": "phr.",
+          "zh": "但另一方面；不過話說回來",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 77.jpg",
+          "source_questions": "132"
+        },
+        {
+          "word": "even so",
+          "pos": "phr.",
+          "zh": "儘管如此",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 77.jpg",
+          "source_questions": "132"
+        },
+        {
+          "word": "to repeat",
+          "pos": "phr.",
+          "zh": "再次重申",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 77.jpg",
+          "source_questions": "132"
+        },
+        {
+          "word": "later",
+          "pos": "adv.",
+          "zh": "之後；稍後",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 77.jpg",
+          "source_questions": "134"
+        },
+        {
+          "word": "meanwhile",
+          "pos": "adv.",
+          "zh": "同時；在此期間",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 77.jpg",
+          "source_questions": "134"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 78.jpg",
+      "sha256": "55e48d69388de4ee68613ca63d0400a9eebce82d8d599c756480f179f5840648",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "cinema",
+          "pos": "n.",
+          "zh": "電影院",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 78.jpg",
+          "source_questions": "135-138"
+        },
+        {
+          "word": "documentary",
+          "pos": "n.",
+          "zh": "紀錄片",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 78.jpg",
+          "source_questions": "135-138"
+        },
+        {
+          "word": "account",
+          "pos": "n.",
+          "zh": "記述；報導",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 78.jpg",
+          "source_questions": "135-138"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 79.jpg",
+      "sha256": "d3d5707a14e40ba0c430b6eeda8c2497035969774a468a65e1b2afebe89d5638",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "extensive",
+          "pos": "adj.",
+          "zh": "廣闊的；大範圍的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 79.jpg",
+          "source_questions": "137"
+        },
+        {
+          "word": "concise",
+          "pos": "adj.",
+          "zh": "簡潔的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 79.jpg",
+          "source_questions": "137"
+        },
+        {
+          "word": "responsibly",
+          "pos": "adv.",
+          "zh": "負責地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 79.jpg",
+          "source_questions": "138"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 80.jpg",
+      "sha256": "18858aa0541cf1a54ec1251dafac59275352cc790fd4ec2263b1865bf5f201ad",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "appreciate",
+          "pos": "v.",
+          "zh": "感謝；欣賞",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 80.jpg",
+          "source_questions": "139-142"
+        },
+        {
+          "word": "handy",
+          "pos": "adj.",
+          "zh": "在手邊的；方便使用的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 80.jpg",
+          "source_questions": "139-142"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 81.jpg",
+      "sha256": "844c507b30f919af5fdd4bc53e8503411de2cb0e736e42c03e0cd0b0a83908cc",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "due",
+          "pos": "adj.",
+          "zh": "到期的；應付的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 81.jpg",
+          "source_questions": "140"
+        },
+        {
+          "word": "lost",
+          "pos": "adj.",
+          "zh": "失去的；遺失的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 81.jpg",
+          "source_questions": "140"
+        },
+        {
+          "word": "wire transfer",
+          "pos": "phr.",
+          "zh": "電匯",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 81.jpg",
+          "source_questions": "141"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 82.jpg",
+      "sha256": "2f969b4c9de644afe05a222b56a8747bc1dca6912b7dc3363b96a6991a185159",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "commercial",
+          "pos": "n./adj.",
+          "zh": "廣告；商業的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 82.jpg",
+          "source_questions": "143-146"
+        },
+        {
+          "word": "cooperation",
+          "pos": "n.",
+          "zh": "合作；協力",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 82.jpg",
+          "source_questions": "143-146"
+        },
+        {
+          "word": "vital",
+          "pos": "adj.",
+          "zh": "至關重要的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 82.jpg",
+          "source_questions": "143-146"
+        },
+        {
+          "word": "figure out",
+          "pos": "phr.",
+          "zh": "想出；弄清楚",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 82.jpg",
+          "source_questions": "143-146"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 83.jpg",
+      "sha256": "edb01a43cd827bb420272e604064afc62a81a438d783fe08c4c7480ca8a5a789",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "spread",
+          "pos": "n.",
+          "zh": "（報章雜誌的）全版廣告；跨頁廣告",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 83.jpg",
+          "source_questions": "145"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 84.jpg",
+      "sha256": "ce4014253b1f3d0c06420d0a73dee153c61b737c931ddacb888a2e5a91945bb5",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "comment",
+          "pos": "v.",
+          "zh": "發表意見；評論",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 84.jpg",
+          "source_questions": "147"
+        },
+        {
+          "word": "procedure",
+          "pos": "n.",
+          "zh": "程序",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 84.jpg",
+          "source_questions": "147"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 85.jpg",
+      "sha256": "d95fa39154c323dd4f423cec3f9bd2f7498526268428794f61e200c8bdf55f0d",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "country music",
+          "pos": "phr.",
+          "zh": "鄉村音樂",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149-150"
+        },
+        {
+          "word": "baseball team",
+          "pos": "phr.",
+          "zh": "棒球隊",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149-150"
+        },
+        {
+          "word": "album",
+          "pos": "n.",
+          "zh": "專輯",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149-150"
+        },
+        {
+          "word": "first pitch",
+          "pos": "phr.",
+          "zh": "（棒球）開球；第一球",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149-150"
+        },
+        {
+          "word": "fame",
+          "pos": "n.",
+          "zh": "名聲",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149-150"
+        },
+        {
+          "word": "make a debut",
+          "pos": "phr.",
+          "zh": "出道；首次登場",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149-150"
+        },
+        {
+          "word": "acting",
+          "pos": "n.",
+          "zh": "演戲",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149-150"
+        },
+        {
+          "word": "enjoy oneself",
+          "pos": "phr.",
+          "zh": "玩得開心",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149-150"
+        },
+        {
+          "word": "league",
+          "pos": "n.",
+          "zh": "聯盟",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149"
+        },
+        {
+          "word": "admission",
+          "pos": "n.",
+          "zh": "准許進入；入場",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149"
+        },
+        {
+          "word": "premiere",
+          "pos": "n.",
+          "zh": "首映",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "149"
+        },
+        {
+          "word": "on a regular basis",
+          "pos": "phr.",
+          "zh": "定期地",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 85.jpg",
+          "source_questions": "150"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 86.jpg",
+      "sha256": "3003379d7a422e49ae8794d29f3f30d671a7b728027ac48373014f5ce83881de",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "growing",
+          "pos": "n.",
+          "zh": "種植；成長",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 86.jpg",
+          "source_questions": "151-153"
+        },
+        {
+          "word": "plot",
+          "pos": "n.",
+          "zh": "（土地）一小塊",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 86.jpg",
+          "source_questions": "151-153"
+        },
+        {
+          "word": "weeding",
+          "pos": "n.",
+          "zh": "除草",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 86.jpg",
+          "source_questions": "151-153"
+        },
+        {
+          "word": "harvesting",
+          "pos": "n.",
+          "zh": "收穫；收成",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 86.jpg",
+          "source_questions": "151-153"
+        },
+        {
+          "word": "grant",
+          "pos": "v.",
+          "zh": "同意；給予",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 86.jpg",
+          "source_questions": "151-153"
+        },
+        {
+          "word": "consent",
+          "pos": "n.",
+          "zh": "同意",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 86.jpg",
+          "source_questions": "151-153"
+        },
+        {
+          "word": "plant",
+          "pos": "v.",
+          "zh": "種植",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 86.jpg",
+          "source_questions": "151-153"
+        },
+        {
+          "word": "shade",
+          "pos": "v.",
+          "zh": "遮蔽；遮蔭",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 86.jpg",
+          "source_questions": "151-153"
+        },
+        {
+          "word": "shed",
+          "pos": "n.",
+          "zh": "（存放物品的）小屋",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 86.jpg",
+          "source_questions": "151-153"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 87.jpg",
+      "sha256": "876ff10b3b24885e1c55235740951c0225682519699ba2391d489b2619224f78",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "necessary supplies",
+          "pos": "phr.",
+          "zh": "必要的用品",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 87.jpg",
+          "source_questions": "153"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 88.jpg",
+      "sha256": "0d110a07dbfa3a630fe147abcef1ab8957511ebcb7b386adf003d2fa872b370a",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "fairly well",
+          "pos": "phr.",
+          "zh": "相當好地；頗好",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 88.jpg",
+          "source_questions": "154-155"
+        },
+        {
+          "word": "sketch",
+          "pos": "n.",
+          "zh": "草圖",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 88.jpg",
+          "source_questions": "154-155"
+        },
+        {
+          "word": "character",
+          "pos": "n.",
+          "zh": "角色",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 88.jpg",
+          "source_questions": "154-155"
+        },
+        {
+          "word": "inclined",
+          "pos": "adj.",
+          "zh": "傾向於……的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 88.jpg",
+          "source_questions": "154-155"
+        },
+        {
+          "word": "mascot",
+          "pos": "n.",
+          "zh": "吉祥物",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 88.jpg",
+          "source_questions": "154-155"
+        },
+        {
+          "word": "interpret",
+          "pos": "v.",
+          "zh": "詮釋；演繹",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 88.jpg",
+          "source_questions": "154-155"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 89.jpg",
+      "sha256": "53aa936b3fc9d0e98a76bc35212046e3682b3b5e21901b521d7532fe8017bddd",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "state-owned",
+          "pos": "adj.",
+          "zh": "國營的；國有的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 89.jpg",
+          "source_questions": "156-158"
+        },
+        {
+          "word": "diesel-powered train",
+          "pos": "phr.",
+          "zh": "柴油動力列車",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 89.jpg",
+          "source_questions": "156-158"
+        },
+        {
+          "word": "takeover",
+          "pos": "n.",
+          "zh": "（企業）收購",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 89.jpg",
+          "source_questions": "156-158"
+        },
+        {
+          "word": "venture",
+          "pos": "v.",
+          "zh": "冒險；大膽行事",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 89.jpg",
+          "source_questions": "156-158"
+        },
+        {
+          "word": "reverse",
+          "pos": "v./adj.",
+          "zh": "逆轉；相反的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 89.jpg",
+          "source_questions": "156-158"
+        },
+        {
+          "word": "tendency",
+          "pos": "n.",
+          "zh": "傾向；趨勢",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 89.jpg",
+          "source_questions": "156-158"
+        },
+        {
+          "word": "take advantage of",
+          "pos": "phr.",
+          "zh": "利用",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 89.jpg",
+          "source_questions": "156-158"
+        },
+        {
+          "word": "heritage",
+          "pos": "n.",
+          "zh": "遺產；文化遺產",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 89.jpg",
+          "source_questions": "156-158"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 90.jpg",
+      "sha256": "2d0e8d075d1c521b443e3eab1652d369ffe04363a3f28b262358f89a70d71e59",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "landscape",
+          "pos": "n.",
+          "zh": "風景；景觀",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 90.jpg",
+          "source_questions": "158"
+        },
+        {
+          "word": "leisurely",
+          "pos": "adj.",
+          "zh": "悠閒的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 90.jpg",
+          "source_questions": "158"
+        },
+        {
+          "word": "pace",
+          "pos": "n.",
+          "zh": "步調；步伐",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 90.jpg",
+          "source_questions": "158"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 91.jpg",
+      "sha256": "b448ee2012060ffd4a2c963b07adb6d98c3b1acb227511c8ec190014e35c61df",
+      "reviewed": true,
+      "new_highlight_occurrences": []
+    },
+    {
+      "file": "預設資料夾 - 92.jpg",
+      "sha256": "c7b46e9304f57542c4e847febb66adfef4f7dc5482021d80aeb305585027ab8d",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "conserve",
+          "pos": "v.",
+          "zh": "節約；保存",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 92.jpg",
+          "source_questions": "161-164"
+        },
+        {
+          "word": "ecologist",
+          "pos": "n.",
+          "zh": "生態學家",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 92.jpg",
+          "source_questions": "161-164"
+        },
+        {
+          "word": "conservation",
+          "pos": "n.",
+          "zh": "節約；保存",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 92.jpg",
+          "source_questions": "161-164"
+        },
+        {
+          "word": "preserve",
+          "pos": "v.",
+          "zh": "保存；保護",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 92.jpg",
+          "source_questions": "161-164"
+        },
+        {
+          "word": "respected",
+          "pos": "adj.",
+          "zh": "受尊重的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 92.jpg",
+          "source_questions": "161-164"
+        },
+        {
+          "word": "cut",
+          "pos": "v.",
+          "zh": "減少",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 92.jpg",
+          "source_questions": "161-164"
+        },
+        {
+          "word": "planet",
+          "pos": "n.",
+          "zh": "星球；地球",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 92.jpg",
+          "source_questions": "161-164"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 93.jpg",
+      "sha256": "ecd1b035a48c7af3fd69555a14cf5385026c440b786c803f17633c3e5c2fdddc",
+      "reviewed": true,
+      "new_highlight_occurrences": []
+    },
+    {
+      "file": "預設資料夾 - 94.jpg",
+      "sha256": "d02888a679577fcaa59154d9a35cff320c6705a7e0af4c59ab3218f7495b0f75",
+      "reviewed": true,
+      "new_highlight_occurrences": []
+    },
+    {
+      "file": "預設資料夾 - 95.jpg",
+      "sha256": "445b4fc33c8a2cd52db7a3ad196d34c82956ef17aba55b1cfb9f9d80e8cdd126",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "be pleased with",
+          "pos": "phr.",
+          "zh": "對……滿意",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 95.jpg",
+          "source_questions": "165-167"
+        },
+        {
+          "word": "advance",
+          "pos": "adj./n.",
+          "zh": "事先的；前進；進展",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 95.jpg",
+          "source_questions": "165-167"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 96.jpg",
+      "sha256": "cd51131eaa05f21ce318a32dfdd43632086c10897b07b52b7638820f0e28ab69",
+      "reviewed": true,
+      "new_highlight_occurrences": []
+    },
+    {
+      "file": "預設資料夾 - 97.jpg",
+      "sha256": "3660ee45a8eb98acfd45a7df3da77b7e9249ae9fad2befc9e3257cd9c07b01f5",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "any thoughts",
+          "pos": "phr.",
+          "zh": "有什麼想法或意見嗎",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 97.jpg",
+          "source_questions": "168-171"
+        },
+        {
+          "word": "turn around",
+          "pos": "phr.",
+          "zh": "扭轉（情況）",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 97.jpg",
+          "source_questions": "168-171"
+        },
+        {
+          "word": "collaborate with",
+          "pos": "phr.",
+          "zh": "和……合作",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 97.jpg",
+          "source_questions": "168-171"
+        },
+        {
+          "word": "turn down",
+          "pos": "phr.",
+          "zh": "拒絕",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 97.jpg",
+          "source_questions": "168-171"
+        },
+        {
+          "word": "solicit",
+          "pos": "v.",
+          "zh": "請求；徵求",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 97.jpg",
+          "source_questions": "168"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 98.jpg",
+      "sha256": "6321ca8f82caf1db9aa2a5efc1cd75301fd5a9a82df685ea42dea35a482b6bf1",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "come up with",
+          "pos": "phr.",
+          "zh": "想出；提出",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 98.jpg",
+          "source_questions": "171"
+        }
+      ]
+    },
+    {
+      "file": "預設資料夾 - 99.jpg",
+      "sha256": "0870ff643b1217241cd23f4e8c22c3e75c099f4543ea98fb7f7c2f54049d7f23",
+      "reviewed": true,
+      "new_highlight_occurrences": [
+        {
+          "word": "private",
+          "pos": "adj.",
+          "zh": "非公開的；私人的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 99.jpg",
+          "source_questions": "172-175"
+        },
+        {
+          "word": "hands-on",
+          "pos": "adj.",
+          "zh": "實際操作的",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 99.jpg",
+          "source_questions": "172-175"
+        },
+        {
+          "word": "draw",
+          "pos": "n.",
+          "zh": "抽獎活動",
+          "day": 32,
+          "source": "reading-test7",
+          "source_label": "閱讀 Test7",
+          "source_photo": "預設資料夾 - 99.jpg",
+          "source_questions": "172-175"
+        }
+      ]
+    }
+  ],
+  "normalization_notes": [
+    "英文變化形還原原形；完整片語保留，不收錄文法解說用語。",
+    "reverse 出現兩處，合併動詞、形容詞義並保留兩處來源。",
+    "make debut 改為標準搭配 make a debut；enjoy oneself 保留反身代名詞搭配。",
+    "所有 32 張照片皆已檢查；無黃色詞彙的照片也保留雜湊紀錄。"
+  ]
+}

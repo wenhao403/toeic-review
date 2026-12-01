@@ -5,7 +5,11 @@
 - `word/新制多益基礎單字/`：原新制多益基礎單字 day1.jpg～day30.jpg，僅移動路徑，未新增單字。
 - `word/國際學村閱讀題庫/Test6/`：33 張已核對照片、144 個單字與片語。使用者確認這批是 Test6，原 Test5 資料夾名稱為誤植，已修正。
 
-reading-test6.json 記錄照片 SHA-256、詞彙、詞性、中文與題號。source-catalog.json 記錄三類照片的新位置與內容雜湊，未作為前端載入資料。
+- `word/國際學村閱讀題庫/Test7/`：32 張已核對照片、128 個單字與片語。固定內部分類 32、source reading-test7。
+
+reading-test7.json 記錄 Test7 的照片、詞彙與來源。
+
+reading-test6.json 記錄照片 SHA-256、詞彙、詞性、中文與題號。source-catalog.json 記錄各類照片的新位置與內容雜湊，未作為前端載入資料。
 
 網站正式單字庫仍內嵌在 ../index.html 的 WORDS。閱讀 Test6 固定使用內部分類 31、source reading-test6，不能變更既有識別碼，避免作答紀錄失聯。新 Test 使用新的固定分類碼與 source reading-testN、source_label 閱讀 TestN；區間選單會依資料自動增加，依 Test 號排序。
 
