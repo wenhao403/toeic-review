@@ -55,6 +55,7 @@ textarea{resize:vertical;min-height:100px}#dictionaryBody td:nth-child(4){min-wi
 .auto-speech-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
 .flash-toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:20px 0 10px}
+.today-copy-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap;margin-left:auto}
 .flash-controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
 .flash-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:10px;margin-top:12px}
 .flash-card{height:148px;display:flex;flex-direction:column;overflow:hidden;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--card);min-width:0}
@@ -240,7 +241,9 @@ textarea{resize:vertical;min-height:100px}#dictionaryBody td:nth-child(4){min-wi
       <p id="weakDescription" class="note"></p>
       <p id="weakScope" class="note"></p><p id="weakAudioStatus" class="note" role="status"></p><button class="btn primary" id="weakStartBtn">重練弱點單字</button>
       <div id="todayFlashReview" hidden>
-        <div class="flash-toolbar"><strong>今日錯題 · 單字卡</strong><span id="flashTotal" class="muted"></span></div>
+        <div class="flash-toolbar"><strong>今日錯題 · 單字卡</strong><div class="today-copy-actions"><span id="flashTotal" class="muted"></span><button id="copyTodayWords" class="btn" type="button">複製單字</button></div></div>
+        <p id="copyTodayStatus" class="note" role="status" hidden></p>
+        <textarea id="copyTodayFallback" aria-label="今日錯題單字清單，請全選複製" readonly hidden style="width:100%;height:150px;box-sizing:border-box"></textarea>
         <div class="flash-controls"><button id="flashRevealAll" class="btn" type="button">顯示全部翻譯</button></div>
         <div id="flashCards" class="flash-grid"></div>
       </div>
@@ -619,6 +622,29 @@ $('#flashRevealAll').addEventListener('click',()=>{loadFlashCards();const words=
 
 let weakView='all';
 function todayWrongPool(daily=dailyStatus()){return WORDS.filter(w=>daily[idOf(w)]?.had_wrong)}
+function todayWrongCopyText(){
+ const stats=activeProgress();
+ const words=todayWrongPool().map(w=>({...w,correct:stats[idOf(w)]?.correct||0,wrong:stats[idOf(w)]?.wrong||0})).sort((a,b)=>b.wrong/(b.correct+b.wrong||1)-a.wrong/(a.correct+a.wrong||1)||b.wrong-a.wrong||a.word.localeCompare(b.word));
+ const clean=value=>String(value||'').replace(/\s+/g,' ').trim();
+ return words.map((w,i)=>{const pos=clean(w.pos).replace(/^[（(]|[）)]$/g,'');return `${i+1}. ${clean(w.word)}${pos?' ('+pos+')':''} ${clean(w.zh)}`}).join('\n');
+}
+$('#copyTodayWords').addEventListener('click',async()=>{
+ loadFlashCards();
+ const text=todayWrongCopyText(),status=$('#copyTodayStatus'),fallback=$('#copyTodayFallback'),button=$('#copyTodayWords');
+ status.hidden=false;fallback.hidden=true;
+ if(!text){status.textContent='目前模式今天還沒有錯題可複製。';return}
+ button.disabled=true;
+ try{
+  try{await navigator.clipboard.writeText(text)}
+  catch{
+   fallback.value=text;fallback.hidden=false;fallback.focus();fallback.select();
+   if(!document.execCommand?.('copy'))throw new Error('manual copy');
+   fallback.hidden=true;
+  }
+  status.textContent=`已複製 ${text.split('\n').length} 個單字。`;
+ }catch{fallback.value=text;fallback.hidden=false;fallback.focus();fallback.select();status.textContent='請全選下方清單並複製，再貼到 LINE。'}
+ finally{button.disabled=false}
+});
 function renderWeak(){
   const listening=practiceMode==='listening',today=weakView==='today';
   $('#weakMode').textContent=listening?' · 聽力（含需要提示）':' · 單字辨識';
@@ -633,6 +659,7 @@ function renderWeak(){
   $('#weakScope').textContent=today?`全部 Day，共 ${rows.length} 個今日錯題${listening?'（含使用提示）':''}，每天早上 6:00 換日。`:`全部 Day，共 ${rows.length} 個弱點單字。沿用設定頁的模式與題數，不受 Day 範圍限制，今天答過也可再練。右側可播放發音或查看例句。`;
   $('#weakStartBtn').textContent=today?'重練今日錯題':'重練弱點單字';
   $('#weakStartBtn').disabled=building||!authReady||!rows.length;
+  $('#copyTodayWords').disabled=!todayWords.length;
   if(today){renderTodayFlashcards(rows);return}
   if(!rows.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=6;td.className='muted';td.textContent=today?'目前模式今天還沒有錯題':'目前模式沒有需要加強的弱點單字';tr.appendChild(td);body.appendChild(tr);return}
   rows.forEach(w=>{
@@ -649,7 +676,7 @@ function renderWeak(){
 
 }
 $('#weakFilterAll').addEventListener('click',()=>{weakView='all';renderWeak()});
-$('#weakFilterToday').addEventListener('click',()=>{weakView='today';renderWeak()});
+$('#weakFilterToday').addEventListener('click',()=>{weakView='today';$('#copyTodayStatus').hidden=true;$('#copyTodayFallback').hidden=true;renderWeak()});
 $('#exportBtn').addEventListener('click',()=>{
   const blob=new Blob([JSON.stringify(progress,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='toeic_progress.json';a.click();URL.revokeObjectURL(a.href);$('#backupMsg').textContent='紀錄已匯出';
 });
