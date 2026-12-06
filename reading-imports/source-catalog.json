@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-06",
   "project_root": "/Users/kevin/Downloads/30daysWord",
   "sources": [
     {
@@ -523,6 +523,132 @@
         {
           "file": "預設資料夾 - 99.jpg",
           "sha256": "0870ff643b1217241cd23f4e8c22c3e75c099f4543ea98fb7f7c2f54049d7f23"
+        }
+      ]
+    },
+    {
+      "kind": "reading-test8",
+      "directory": "word/國際學村閱讀題庫/Test 8",
+      "photos": [
+        {
+          "file": "預設資料夾 - 108.jpg",
+          "sha256": "5d94f8ec579116968272adc64e5b1cfc9276b931185ced82c432893ab9bebf8a"
+        },
+        {
+          "file": "預設資料夾 - 109.jpg",
+          "sha256": "8c919c8d88fa34ee5155694f7fe8a08d0ae99a444175fe1481aae3bc30100b96"
+        },
+        {
+          "file": "預設資料夾 - 110.jpg",
+          "sha256": "2d54d1581ff5d776625824d5395c4a806dcb4c88f6a5f31106a1c4f52d9e45ed"
+        },
+        {
+          "file": "預設資料夾 - 111.jpg",
+          "sha256": "2666220c028d4c62503ba2bb958a1dfe453bbf79ca357b068b473c6ff15a5e25"
+        },
+        {
+          "file": "預設資料夾 - 112.jpg",
+          "sha256": "fd83ce02f5a60f1dfe70d44ab5da92aabef24cbdb64f51b3da9a25412697612b"
+        },
+        {
+          "file": "預設資料夾 - 113.jpg",
+          "sha256": "c052c0c76c713c8487de2809c17149fd3b7c4e6738ff55e3cbc2b4a6677be26c"
+        },
+        {
+          "file": "預設資料夾 - 114.jpg",
+          "sha256": "297663fb6a90767c18ba36a62e3ece9ffdeee5cebb5a553cd5a0761767258e63"
+        },
+        {
+          "file": "預設資料夾 - 115.jpg",
+          "sha256": "1eee36f3c0497ac268ca68e401e809b5077f8e36758e9ef547f56f8887c311d2"
+        },
+        {
+          "file": "預設資料夾 - 116.jpg",
+          "sha256": "5154aef673e3cec3f55a207d897d417cc0efa0610b07f728f7f8a829f88ec2af"
+        },
+        {
+          "file": "預設資料夾 - 117.jpg",
+          "sha256": "1b3a48d2ead9f3b36a08ba1293a47eacf13985beb8b88d5462e2fcc42bf2df05"
+        },
+        {
+          "file": "預設資料夾 - 118.jpg",
+          "sha256": "1547e015c41833e57dc6f4bb59fa9fe505e385c370256147afccc20f8ed7abb6"
+        },
+        {
+          "file": "預設資料夾 - 119.jpg",
+          "sha256": "4a4c241c55eb1a16fa8e241039f8305e23ecadcbd593f51026977de8bb115a11"
+        },
+        {
+          "file": "預設資料夾 - 120.jpg",
+          "sha256": "5a5de290e38833955843e1af2cba867f8298cae36716ac16bde50d910377f5d6"
+        },
+        {
+          "file": "預設資料夾 - 121.jpg",
+          "sha256": "15e674e2beae21a39a65d7b1f1c24f37805f8fad7004fb353f7743e4f60e8be2"
+        },
+        {
+          "file": "預設資料夾 - 122.jpg",
+          "sha256": "8688232115f743e95897c8cedaaa3c395e525cd5649c679e9353f0af5f7e9cd7"
+        },
+        {
+          "file": "預設資料夾 - 123.jpg",
+          "sha256": "4599980e2b1efe1a521e03c7ba81bd632a4812c08eee1e9f3627cd871d00d7ef"
+        },
+        {
+          "file": "預設資料夾 - 124.jpg",
+          "sha256": "3e1251cb8694538aeaaced59cfc037f7b74d44866ffc804ebe7f9f1146da9950"
+        },
+        {
+          "file": "預設資料夾 - 125.jpg",
+          "sha256": "a7a6674029a6321bad2f1b5f0cf3c070900b2590e6ed72c8fc61c9b792bb4f7a"
+        },
+        {
+          "file": "預設資料夾 - 126.jpg",
+          "sha256": "f5902c6f05a62b16256a6a1d1654768b0c292ca544b2c32ae6e479c721a9273e"
+        },
+        {
+          "file": "預設資料夾 - 127.jpg",
+          "sha256": "cd38eeb72c5b480d23f7fd73e69ddb9007ced06097a6f42d736bbf8e983b2cce"
+        },
+        {
+          "file": "預設資料夾 - 128.jpg",
+          "sha256": "f67101b504a8d9bf58a2632469a66c60955d3e02a6f2b7365a0afba3eb6ce70b"
+        },
+        {
+          "file": "預設資料夾 - 129.jpg",
+          "sha256": "823721aede127d62c2c95e67366361e54fe5ea79da279411ee5d62fbbabd43ed"
+        },
+        {
+          "file": "預設資料夾 - 130.jpg",
+          "sha256": "0516040ac0aa04bf61c82e96870675cfd5eecb28febb64a35fc846903f1b48d7"
+        },
+        {
+          "file": "預設資料夾 - 131.jpg",
+          "sha256": "525fc4d0e1a8c307804b012671aaeea8f7c8384888a196528fba6ff26efa7e7f"
+        },
+        {
+          "file": "預設資料夾 - 132.jpg",
+          "sha256": "e6a4f8a3830dc0431c34c603155fdc994e187281d52318334aa5766b7f6bb933"
+        },
+        {
+          "file": "預設資料夾 - 133.jpg",
+          "sha256": "bd733dd27a115d709c6c5de1b9960b278eaa07753026892853cefdcccf7aa12d"
+        },
+        {
+          "file": "預設資料夾 - 134.jpg",
+          "sha256": "fde3963ba81a9284994fdeb2d60a1b46daadd2fccbbbfc99029dd9b531dfa375"
+        },
+        {
+          "file": "預設資料夾 - 135.jpg",
+          "sha256": "f7ecd45ee43d752b25b8646bf03fc5c38f18b275fa6dd3b0df59f61e6d6dfc8f"
+        },
+        {
+          "file": "預設資料夾 - 136.jpg",
+          "sha256": "3f6f9bc902918b3c702658baac16dac886c25df0b27b048e3f1229b2c9017d63"
+        },
+        {
+          "file": "預設資料夾 - 137.jpg",
+          "sha256": "e401640073d5a072dd7d61214882471cfb1e9225af142b55bb175be0e4903eb8"
         }
       ]
     }
