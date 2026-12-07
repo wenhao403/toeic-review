@@ -152,7 +152,7 @@ textarea{resize:vertical;min-height:100px}#dictionaryBody td:nth-child(4){min-wi
   </div>
 
   <section id="home" class="panel active">
-    <div class="card" style="margin-bottom:12px"><label for="practiceMode">練習模式</label><select id="practiceMode"><option value="reading">單字辨識</option><option value="listening">聽力練習</option></select><div id="readingAutoHome"><label class="auto-speech-control"><input id="readingAutoHomeToggle" class="auto-speech-toggle" type="checkbox" role="switch">單字辨識自動發音</label></div><div><label class="auto-speech-control"><input id="autoNextHomeToggle" class="auto-speech-toggle" type="checkbox" role="switch">答對自動下一題</label></div><p class="note">聽力練習先隱藏英文並播放發音。兩種模式的熟練度、今日已答與續答進度分開計算。</p></div>
+    <div class="card" style="margin-bottom:12px"><label for="practiceMode">練習模式</label><select id="practiceMode"><option value="reading">單字辨識</option><option value="listening">聽力練習</option></select><div id="readingAutoHome"><label class="auto-speech-control"><input id="readingAutoHomeToggle" class="auto-speech-toggle" type="checkbox" role="switch">單字辨識自動發音</label></div><div><label class="auto-speech-control"><input id="autoNextHomeToggle" class="auto-speech-toggle" type="checkbox" role="switch" title="開啟：答對 0.2 秒、答錯 4 秒後自動下一題；關閉：手動下一題">自動下一題</label></div><p class="note">聽力練習先隱藏英文並播放發音。兩種模式的熟練度、今日已答與續答進度分開計算。</p></div>
     <div class="grid">
       <div class="card"><div class="muted">所選範圍單字</div><div id="totalWords" class="stat">0</div></div>
       <div class="card"><div class="muted">今日剩餘單字</div><div id="poolWords" class="stat">0</div></div>
@@ -209,7 +209,7 @@ textarea{resize:vertical;min-height:100px}#dictionaryBody td:nth-child(4){min-wi
     <div class="card quiz">
       <div class="row" style="justify-content:space-between"><span id="qProgress" class="muted">尚未建立題目</span><span id="qScore" class="muted">答對 0</span></div>
       <div id="readingAutoQuiz" style="text-align:right"><label class="auto-speech-control"><input id="readingAutoQuizToggle" class="auto-speech-toggle" type="checkbox" role="switch">自動發音</label></div>
-      <div style="text-align:right"><label class="auto-speech-control"><input id="autoNextQuizToggle" class="auto-speech-toggle" type="checkbox" role="switch">答對自動下一題</label></div>
+      <div style="text-align:right"><label class="auto-speech-control"><input id="autoNextQuizToggle" class="auto-speech-toggle" type="checkbox" role="switch" title="開啟：答對 0.2 秒、答錯 4 秒後自動下一題；關閉：手動下一題">自動下一題</label></div>
       <div class="bar" style="margin-top:10px"><div id="qBar"></div></div>
       <div class="question-meta-row"><div id="qDay" class="muted"></div><button id="redoAnswerBtn" class="btn redo-answer" type="button" hidden disabled title="按下一題前可重新選擇；僅記錄最後一次答案">重新作答</button></div>
       <div class="question-word-row"><div class="wordline"><div id="qWord" class="word">先到「設定」建立題目</div><button id="speakBtn" class="btn speaker" type="button" style="display:none" aria-label="播放發音">🔊</button></div></div>
@@ -421,15 +421,15 @@ function cancelAnswerAdvance(){if(answerAdvanceTimer!==null){clearTimeout(answer
 function updateAutoNextControls(){for(const id of ['#autoNextHomeToggle','#autoNextQuizToggle'])$(id).checked=autoNextCorrect}
 function advanceQuestion(){cancelAnswerAdvance();if(!locked||!finishEditableAnswer())return;idx++;locked=false;renderQuestion();try{persistRound()}catch{}}
 function scheduleAnswerAdvance(){
- cancelAnswerAdvance();if(!locked||!answerDraft||document.hidden||!$('#quiz').classList.contains('active'))return;
- const isCorrect=answerDraft.event.correct;if(isCorrect&&!autoNextCorrect)return;
+ cancelAnswerAdvance();if(!autoNextCorrect||!locked||!answerDraft||document.hidden||!$('#quiz').classList.contains('active'))return;
+ const isCorrect=answerDraft.event.correct;
  const draftId=answerDraft.event.id,questionIndex=idx,key=roundKey();
  answerAdvanceTimer=setTimeout(()=>{
   answerAdvanceTimer=null;
-  if((isCorrect&&!autoNextCorrect)||document.hidden||!$('#quiz').classList.contains('active')||!locked||answerDraft?.event.id!==draftId||idx!==questionIndex||roundKey()!==key)return;
+  if(!autoNextCorrect||document.hidden||!$('#quiz').classList.contains('active')||!locked||answerDraft?.event.id!==draftId||idx!==questionIndex||roundKey()!==key)return;
   if(roundDate!==taipeiDate()){refreshDay();return}
   advanceQuestion();
- },isCorrect?200:3000);
+ },isCorrect?200:4000);
 }
 for(const id of ['#autoNextHomeToggle','#autoNextQuizToggle'])$(id).addEventListener('change',()=>{
  autoNextCorrect=$(id).checked;updateAutoNextControls();cancelAnswerAdvance();
