@@ -1,0 +1,6120 @@
+{
+  "source": "reading-test2",
+  "label": "閱讀 Test 2",
+  "internal_group": 35,
+  "imported_on": "2026-12-10",
+  "photo_directory": "word/國際學村閱讀題庫/Test 2",
+  "photo_directory_relative_to": "project_root",
+  "entries": [
+    {
+      "word": "among",
+      "pos": "prep.",
+      "zh": "在三個以上的人或事物之中；在……之間",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 187.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 187.jpg"
+        }
+      ]
+    },
+    {
+      "word": "historic house",
+      "pos": "phr.",
+      "zh": "歷史住宅",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 187.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 187.jpg"
+        }
+      ]
+    },
+    {
+      "word": "director",
+      "pos": "n.",
+      "zh": "董事",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 187.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 187.jpg"
+        }
+      ]
+    },
+    {
+      "word": "executive",
+      "pos": "n.",
+      "zh": "高層主管",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 187.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 187.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 218.jpg"
+        }
+      ]
+    },
+    {
+      "word": "tenant",
+      "pos": "n.",
+      "zh": "租戶；房客",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 187.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 187.jpg"
+        }
+      ]
+    },
+    {
+      "word": "lease",
+      "pos": "n.",
+      "zh": "租約",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 187.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 187.jpg"
+        }
+      ]
+    },
+    {
+      "word": "proprietor",
+      "pos": "n.",
+      "zh": "所有人；業主",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 187.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 187.jpg"
+        }
+      ]
+    },
+    {
+      "word": "move out",
+      "pos": "phr.",
+      "zh": "搬離",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 187.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 187.jpg"
+        }
+      ]
+    },
+    {
+      "word": "graduate at the top of one's class",
+      "pos": "phr.",
+      "zh": "以班上第一名畢業",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "prestigious",
+      "pos": "adj.",
+      "zh": "有名望的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "practical",
+      "pos": "adj.",
+      "zh": "實際的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "deliberate",
+      "pos": "adj.",
+      "zh": "慎重的；故意的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "supplemental",
+      "pos": "adj.",
+      "zh": "補充的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "compare",
+      "pos": "v.",
+      "zh": "比較",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "tile",
+      "pos": "n.",
+      "zh": "瓷磚",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "harm",
+      "pos": "v.",
+      "zh": "傷害",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "reveal",
+      "pos": "v.",
+      "zh": "揭露",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "in a smooth manner",
+      "pos": "phr.",
+      "zh": "順暢地；順利地",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "regular",
+      "pos": "adj.",
+      "zh": "定期的；老顧客的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "regularity",
+      "pos": "n.",
+      "zh": "規律性",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "publicity",
+      "pos": "n.",
+      "zh": "宣傳；媒體關注",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "produce",
+      "pos": "v. / n.",
+      "zh": "製作；生產；農產品",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "approve of",
+      "pos": "phr.",
+      "zh": "贊成；批准",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "point out",
+      "pos": "phr.",
+      "zh": "指出……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "result from",
+      "pos": "phr.",
+      "zh": "由……造成",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "campaign",
+      "pos": "n.",
+      "zh": "廣告或宣傳活動",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 188.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 188.jpg"
+        }
+      ]
+    },
+    {
+      "word": "recruit",
+      "pos": "n. / v.",
+      "zh": "新成員；招募",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "be entitled to",
+      "pos": "phr.",
+      "zh": "有權得到……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "provided that",
+      "pos": "conj.",
+      "zh": "只要……就……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "as though",
+      "pos": "conj.",
+      "zh": "好像……一樣",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "along with",
+      "pos": "phr.",
+      "zh": "和……一起",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 197.jpg"
+        }
+      ]
+    },
+    {
+      "word": "except for",
+      "pos": "phr.",
+      "zh": "除了……以外",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "full refund",
+      "pos": "phr.",
+      "zh": "全額退款",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "in the coming year",
+      "pos": "phr.",
+      "zh": "在明年",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "up to",
+      "pos": "phr.",
+      "zh": "最多達……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "weekly hours",
+      "pos": "phr.",
+      "zh": "每週工時",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "beneficial",
+      "pos": "adj.",
+      "zh": "有益的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 189.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 189.jpg"
+        }
+      ]
+    },
+    {
+      "word": "conventional",
+      "pos": "adj.",
+      "zh": "普通的；傳統的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "habitual",
+      "pos": "adj.",
+      "zh": "習慣性的",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "defective",
+      "pos": "adj.",
+      "zh": "有缺陷的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "appropriate",
+      "pos": "adj.",
+      "zh": "適當的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "innovative",
+      "pos": "adj.",
+      "zh": "創新的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "house paint",
+      "pos": "phr.",
+      "zh": "住宅用漆",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "resist",
+      "pos": "v.",
+      "zh": "抵抗",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "resistant",
+      "pos": "adj.",
+      "zh": "抵抗的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "resistant to",
+      "pos": "phr.",
+      "zh": "抵抗……的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "resistance",
+      "pos": "n.",
+      "zh": "抵抗",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "awkwardly",
+      "pos": "adv.",
+      "zh": "尷尬地",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "silently",
+      "pos": "adv.",
+      "zh": "安靜地",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "solidly",
+      "pos": "adv.",
+      "zh": "堅固地",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "intended",
+      "pos": "adj.",
+      "zh": "預期的；計畫的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 190.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 190.jpg"
+        }
+      ]
+    },
+    {
+      "word": "wide",
+      "pos": "adj.",
+      "zh": "寬的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 191.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 191.jpg"
+        }
+      ]
+    },
+    {
+      "word": "widen",
+      "pos": "v.",
+      "zh": "加寬；擴展；拓寬",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 191.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 191.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 226.jpg"
+        }
+      ]
+    },
+    {
+      "word": "be widely known",
+      "pos": "phr.",
+      "zh": "廣為人知",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 191.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 191.jpg"
+        }
+      ]
+    },
+    {
+      "word": "clue",
+      "pos": "n.",
+      "zh": "線索",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 191.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 191.jpg"
+        }
+      ]
+    },
+    {
+      "word": "be seated",
+      "pos": "phr.",
+      "zh": "被安排入座；就座",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 191.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 191.jpg"
+        }
+      ]
+    },
+    {
+      "word": "immediately",
+      "pos": "adv.",
+      "zh": "馬上；立刻",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 191.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 191.jpg"
+        }
+      ]
+    },
+    {
+      "word": "upon",
+      "pos": "prep.",
+      "zh": "一……就……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 191.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 191.jpg"
+        }
+      ]
+    },
+    {
+      "word": "colleague",
+      "pos": "n.",
+      "zh": "同事",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 191.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 191.jpg"
+        }
+      ]
+    },
+    {
+      "word": "disconnect",
+      "pos": "v.",
+      "zh": "中斷；切斷供應",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "designate",
+      "pos": "v.",
+      "zh": "指定；指派",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "legally",
+      "pos": "adv.",
+      "zh": "合法地",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "party",
+      "pos": "n.",
+      "zh": "合約等的一方",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "editor-in-chief",
+      "pos": "n.",
+      "zh": "總編輯",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "readership",
+      "pos": "n.",
+      "zh": "讀者數；讀者層",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "expand",
+      "pos": "v.",
+      "zh": "擴展；拓展",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "conserve",
+      "pos": "v.",
+      "zh": "節省；保存",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "production",
+      "pos": "n.",
+      "zh": "製作；生產",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "photocopy",
+      "pos": "n.",
+      "zh": "影印本",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "limitation",
+      "pos": "n.",
+      "zh": "限制",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "limit",
+      "pos": "n. / v.",
+      "zh": "限制",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "place a limit on",
+      "pos": "phr.",
+      "zh": "對……做出限制",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "limitless",
+      "pos": "adj.",
+      "zh": "無限的",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 192.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 192.jpg"
+        }
+      ]
+    },
+    {
+      "word": "be obligated to",
+      "pos": "phr.",
+      "zh": "有義務做……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 193.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 193.jpg"
+        }
+      ]
+    },
+    {
+      "word": "penalize",
+      "pos": "v.",
+      "zh": "處罰",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 193.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 193.jpg"
+        }
+      ]
+    },
+    {
+      "word": "anticipate",
+      "pos": "v.",
+      "zh": "預期",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 193.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 193.jpg"
+        }
+      ]
+    },
+    {
+      "word": "begin in a month",
+      "pos": "phr.",
+      "zh": "在一個月後開始",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 193.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 193.jpg"
+        }
+      ]
+    },
+    {
+      "word": "proposal",
+      "pos": "n.",
+      "zh": "提案",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 193.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 193.jpg"
+        }
+      ]
+    },
+    {
+      "word": "scientific achievement",
+      "pos": "phr.",
+      "zh": "科學成就",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "award",
+      "pos": "n. / v.",
+      "zh": "獎項；給予；授予",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "species",
+      "pos": "n.",
+      "zh": "物種",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "dedication",
+      "pos": "n.",
+      "zh": "奉獻；投入；獻詞；致謝辭",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 214.jpg"
+        }
+      ]
+    },
+    {
+      "word": "identification",
+      "pos": "n.",
+      "zh": "辨認",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "work all night",
+      "pos": "phr.",
+      "zh": "工作一整夜",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "diligently",
+      "pos": "adv.",
+      "zh": "勤奮地",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "entirely",
+      "pos": "adv.",
+      "zh": "完全地",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "workplace injury",
+      "pos": "phr.",
+      "zh": "工作場所受傷",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "injury",
+      "pos": "n.",
+      "zh": "受傷",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "in compensation for",
+      "pos": "phr.",
+      "zh": "作為對……的補償",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "on behalf of",
+      "pos": "phr.",
+      "zh": "代表……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "to the extent of",
+      "pos": "phr.",
+      "zh": "到……的程度",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "in preference to",
+      "pos": "phr.",
+      "zh": "優先於……；而不是……",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "fleece jacket",
+      "pos": "phr.",
+      "zh": "刷毛外套",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "harsh",
+      "pos": "adj.",
+      "zh": "嚴酷的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "improvement",
+      "pos": "n.",
+      "zh": "改善；增加",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "attraction",
+      "pos": "n.",
+      "zh": "吸引力；景點",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "occupation",
+      "pos": "n.",
+      "zh": "職業；佔據",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "fleece",
+      "pos": "n.",
+      "zh": "抓毛絨；刷毛材質",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 194.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 194.jpg"
+        }
+      ]
+    },
+    {
+      "word": "ribbon-cutting",
+      "pos": "n.",
+      "zh": "開幕剪綵",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "ceremony",
+      "pos": "n.",
+      "zh": "典禮",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "take place",
+      "pos": "phr.",
+      "zh": "舉行",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "over the coming years",
+      "pos": "phr.",
+      "zh": "在未來幾年內",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "fulfill",
+      "pos": "v.",
+      "zh": "履行；實現",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "mayor",
+      "pos": "n.",
+      "zh": "市長",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "campaign promise",
+      "pos": "phr.",
+      "zh": "競選承諾",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "recreational",
+      "pos": "adj.",
+      "zh": "娛樂的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "in large numbers",
+      "pos": "phr.",
+      "zh": "很多地；大批地",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "thank",
+      "pos": "v.",
+      "zh": "感謝",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        }
+      ]
+    },
+    {
+      "word": "rather",
+      "pos": "adv.",
+      "zh": "相當；頗為",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 195.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 195.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 196.jpg"
+        }
+      ]
+    },
+    {
+      "word": "enough",
+      "pos": "adv.",
+      "zh": "足夠地",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 196.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 196.jpg"
+        }
+      ]
+    },
+    {
+      "word": "so far",
+      "pos": "phr.",
+      "zh": "目前為止",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 196.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 196.jpg"
+        }
+      ]
+    },
+    {
+      "word": "right",
+      "pos": "adv.",
+      "zh": "正好；就……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 196.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 196.jpg"
+        }
+      ]
+    },
+    {
+      "word": "celebrity",
+      "pos": "n.",
+      "zh": "名人",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 196.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 196.jpg"
+        }
+      ]
+    },
+    {
+      "word": "present",
+      "pos": "adj. / v.",
+      "zh": "出席的；在場的；提出；呈現",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 196.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 196.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "round-trip",
+      "pos": "adj.",
+      "zh": "來回的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 197.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 197.jpg"
+        }
+      ]
+    },
+    {
+      "word": "domestic",
+      "pos": "adj.",
+      "zh": "國內的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 197.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 197.jpg"
+        }
+      ]
+    },
+    {
+      "word": "qualify for",
+      "pos": "phr.",
+      "zh": "有得到……的資格",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 197.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 197.jpg"
+        }
+      ]
+    },
+    {
+      "word": "platinum-level membership",
+      "pos": "phr.",
+      "zh": "白金等級會員資格",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 197.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 197.jpg"
+        }
+      ]
+    },
+    {
+      "word": "lounge",
+      "pos": "n.",
+      "zh": "休息室",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 197.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 197.jpg"
+        }
+      ]
+    },
+    {
+      "word": "accessible to",
+      "pos": "phr.",
+      "zh": "某人可以使用的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 197.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 197.jpg"
+        }
+      ]
+    },
+    {
+      "word": "access code",
+      "pos": "phr.",
+      "zh": "存取密碼；登入密碼",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 197.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 197.jpg"
+        }
+      ]
+    },
+    {
+      "word": "keep track of",
+      "pos": "phr.",
+      "zh": "追蹤……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 197.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 197.jpg"
+        }
+      ]
+    },
+    {
+      "word": "praise",
+      "pos": "v.",
+      "zh": "稱讚",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "admire",
+      "pos": "v.",
+      "zh": "欣賞；欽佩",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "elevate",
+      "pos": "v.",
+      "zh": "提高；抬起",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "exclusive",
+      "pos": "adj.",
+      "zh": "獨佔的；專用的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "necessary",
+      "pos": "adj.",
+      "zh": "必要的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "residual",
+      "pos": "adj.",
+      "zh": "剩餘的",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "mutual",
+      "pos": "adj.",
+      "zh": "相互的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "renew",
+      "pos": "v.",
+      "zh": "更新；續訂",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 218.jpg"
+        }
+      ]
+    },
+    {
+      "word": "destination",
+      "pos": "n.",
+      "zh": "目的地",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "convenient",
+      "pos": "adj.",
+      "zh": "便利的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "acquisition",
+      "pos": "n.",
+      "zh": "獲得；習得",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 198.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 198.jpg"
+        }
+      ]
+    },
+    {
+      "word": "boutique",
+      "pos": "n.",
+      "zh": "精品店",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 199.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 199.jpg"
+        }
+      ]
+    },
+    {
+      "word": "stop by",
+      "pos": "phr.",
+      "zh": "順便拜訪",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 199.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 199.jpg"
+        }
+      ]
+    },
+    {
+      "word": "try some samples",
+      "pos": "phr.",
+      "zh": "試用一些樣品",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 199.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 199.jpg"
+        }
+      ]
+    },
+    {
+      "word": "fragrance",
+      "pos": "n.",
+      "zh": "香水；香氣",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 199.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 199.jpg"
+        }
+      ]
+    },
+    {
+      "word": "founder",
+      "pos": "n.",
+      "zh": "創辦人",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 199.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 199.jpg"
+        }
+      ]
+    },
+    {
+      "word": "shift",
+      "pos": "n.",
+      "zh": "輪班；值班時段",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 199.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 199.jpg"
+        }
+      ]
+    },
+    {
+      "word": "perfume",
+      "pos": "n.",
+      "zh": "香水",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 199.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 199.jpg"
+        }
+      ]
+    },
+    {
+      "word": "in business",
+      "pos": "phr.",
+      "zh": "營業中",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 200.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 200.jpg"
+        }
+      ]
+    },
+    {
+      "word": "out of",
+      "pos": "prep.",
+      "zh": "往……外；從……離開",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 200.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 200.jpg"
+        }
+      ]
+    },
+    {
+      "word": "out of business",
+      "pos": "phr.",
+      "zh": "停止營業；倒閉",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 200.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 200.jpg"
+        }
+      ]
+    },
+    {
+      "word": "check",
+      "pos": "n.",
+      "zh": "支票",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 200.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 200.jpg"
+        }
+      ]
+    },
+    {
+      "word": "struggle",
+      "pos": "v.",
+      "zh": "艱難地進行",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 201.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 201.jpg"
+        }
+      ]
+    },
+    {
+      "word": "entrepreneur",
+      "pos": "n.",
+      "zh": "企業家",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 201.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 201.jpg"
+        }
+      ]
+    },
+    {
+      "word": "file",
+      "pos": "v.",
+      "zh": "提交",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 201.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 201.jpg"
+        }
+      ]
+    },
+    {
+      "word": "tax form",
+      "pos": "phr.",
+      "zh": "稅務表單",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 201.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 201.jpg"
+        }
+      ]
+    },
+    {
+      "word": "prominent",
+      "pos": "adj.",
+      "zh": "著名的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 201.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 201.jpg"
+        }
+      ]
+    },
+    {
+      "word": "costly",
+      "pos": "adj.",
+      "zh": "昂貴的；代價很大的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 201.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 201.jpg"
+        }
+      ]
+    },
+    {
+      "word": "testimonial",
+      "pos": "n.",
+      "zh": "顧客或客戶的使用見證",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 201.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 201.jpg"
+        }
+      ]
+    },
+    {
+      "word": "however",
+      "pos": "adv.",
+      "zh": "不過；然而",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 202.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 202.jpg"
+        }
+      ]
+    },
+    {
+      "word": "barely",
+      "pos": "adv.",
+      "zh": "很少；幾乎不",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 202.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 202.jpg"
+        }
+      ]
+    },
+    {
+      "word": "inquiry",
+      "pos": "n.",
+      "zh": "詢問",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 202.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 202.jpg"
+        }
+      ]
+    },
+    {
+      "word": "balance an account",
+      "pos": "phr.",
+      "zh": "結清帳目",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 202.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 202.jpg"
+        }
+      ]
+    },
+    {
+      "word": "promptly",
+      "pos": "adv.",
+      "zh": "立即",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 202.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 202.jpg"
+        }
+      ]
+    },
+    {
+      "word": "special offer",
+      "pos": "phr.",
+      "zh": "特別優惠",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 203.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 203.jpg"
+        }
+      ]
+    },
+    {
+      "word": "small",
+      "pos": "adj.",
+      "zh": "小的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 203.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 203.jpg"
+        }
+      ]
+    },
+    {
+      "word": "chat dialogue",
+      "pos": "phr.",
+      "zh": "聊天對話",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 203.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 203.jpg"
+        }
+      ]
+    },
+    {
+      "word": "prompt",
+      "pos": "adj.",
+      "zh": "迅速的；即時的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 203.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 203.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 204.jpg"
+        }
+      ]
+    },
+    {
+      "word": "stylish",
+      "pos": "adj.",
+      "zh": "時髦的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 203.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 203.jpg"
+        }
+      ]
+    },
+    {
+      "word": "offer",
+      "pos": "n.",
+      "zh": "優惠",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 203.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 203.jpg"
+        }
+      ]
+    },
+    {
+      "word": "get off",
+      "pos": "phr.",
+      "zh": "下車",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 203.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 203.jpg"
+        }
+      ]
+    },
+    {
+      "word": "outlet",
+      "pos": "n.",
+      "zh": "經銷點；專賣店",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 203.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 203.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 204.jpg"
+        }
+      ]
+    },
+    {
+      "word": "branch",
+      "pos": "n.",
+      "zh": "分店",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 204.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 204.jpg"
+        }
+      ]
+    },
+    {
+      "word": "fast",
+      "pos": "adj.",
+      "zh": "快速的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 204.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 204.jpg"
+        }
+      ]
+    },
+    {
+      "word": "open a chat dialogue",
+      "pos": "phr.",
+      "zh": "開啟聊天對話",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 204.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 204.jpg"
+        }
+      ]
+    },
+    {
+      "word": "go on",
+      "pos": "phr.",
+      "zh": "持續；繼續",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 205.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 205.jpg"
+        }
+      ]
+    },
+    {
+      "word": "for a while",
+      "pos": "phr.",
+      "zh": "一段時間",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 205.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 205.jpg"
+        }
+      ]
+    },
+    {
+      "word": "pick up",
+      "pos": "phr.",
+      "zh": "領取",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 205.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 205.jpg"
+        }
+      ]
+    },
+    {
+      "word": "development",
+      "pos": "n.",
+      "zh": "開發案；建案",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 205.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 205.jpg"
+        }
+      ]
+    },
+    {
+      "word": "look up",
+      "pos": "phr.",
+      "zh": "查詢",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 205.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 205.jpg"
+        }
+      ]
+    },
+    {
+      "word": "in about ten minutes",
+      "pos": "phr.",
+      "zh": "大約十分鐘後",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 205.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 205.jpg"
+        }
+      ]
+    },
+    {
+      "word": "conduct",
+      "pos": "v.",
+      "zh": "進行；實施",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "tourism bureau",
+      "pos": "phr.",
+      "zh": "觀光局",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "surrounding",
+      "pos": "adj.",
+      "zh": "周圍的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "ski lodge",
+      "pos": "phr.",
+      "zh": "滑雪小屋",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "meteorologist",
+      "pos": "n.",
+      "zh": "氣象學者",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "powdery snow",
+      "pos": "phr.",
+      "zh": "粉狀細雪",
+      "day": 35,
+      "toeic_priority": 1,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "refer to",
+      "pos": "phr.",
+      "zh": "提及……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "record-breaking",
+      "pos": "adj.",
+      "zh": "破紀錄的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "skyrocket",
+      "pos": "v.",
+      "zh": "突然高升；飛漲",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "lodge",
+      "pos": "n.",
+      "zh": "山林小屋；鄉間小屋",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "boost",
+      "pos": "n.",
+      "zh": "景氣等的增長",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "boom",
+      "pos": "n.",
+      "zh": "繁榮",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "draw",
+      "pos": "v.",
+      "zh": "吸引",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "year-round",
+      "pos": "adv. / adj.",
+      "zh": "全年地；全年的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "engage in",
+      "pos": "phr.",
+      "zh": "從事……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 206.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 206.jpg"
+        }
+      ]
+    },
+    {
+      "word": "publication",
+      "pos": "n.",
+      "zh": "出版物；出版品",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "issue",
+      "pos": "n.",
+      "zh": "期；期刊的一期",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "one year",
+      "pos": "phr.",
+      "zh": "一年",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "exclusively",
+      "pos": "adv.",
+      "zh": "專屬地；獨佔地",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "discontinued",
+      "pos": "adj.",
+      "zh": "被終止的；停產的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "have access to",
+      "pos": "phr.",
+      "zh": "可以存取或利用……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "grow in popularity",
+      "pos": "phr.",
+      "zh": "變得更受歡迎；人氣上升",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "put out",
+      "pos": "phr.",
+      "zh": "發行",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "founding",
+      "pos": "n.",
+      "zh": "創立",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "switch over to",
+      "pos": "phr.",
+      "zh": "轉換到……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "medium",
+      "pos": "n.",
+      "zh": "媒介",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "last year",
+      "pos": "phr.",
+      "zh": "去年",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 207.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 207.jpg"
+        }
+      ]
+    },
+    {
+      "word": "suggest",
+      "pos": "v.",
+      "zh": "暗示；建議",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 208.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 208.jpg"
+        }
+      ]
+    },
+    {
+      "word": "print issue",
+      "pos": "phr.",
+      "zh": "印刷版期刊",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 208.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 208.jpg"
+        }
+      ]
+    },
+    {
+      "word": "feature",
+      "pos": "v.",
+      "zh": "以……作為特色內容",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 208.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 208.jpg"
+        }
+      ]
+    },
+    {
+      "word": "content",
+      "pos": "n.",
+      "zh": "內容",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 208.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 208.jpg"
+        }
+      ]
+    },
+    {
+      "word": "newsstand",
+      "pos": "n.",
+      "zh": "報攤",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 208.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 208.jpg"
+        }
+      ]
+    },
+    {
+      "word": "conservation",
+      "pos": "n.",
+      "zh": "保存；保護",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 209.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 209.jpg"
+        }
+      ]
+    },
+    {
+      "word": "reach out to",
+      "pos": "phr.",
+      "zh": "聯絡……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 209.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 209.jpg"
+        }
+      ]
+    },
+    {
+      "word": "institute",
+      "pos": "n.",
+      "zh": "研究所；協會",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 209.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 209.jpg"
+        }
+      ]
+    },
+    {
+      "word": "penguin",
+      "pos": "n.",
+      "zh": "企鵝",
+      "day": 35,
+      "toeic_priority": 1,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 209.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 209.jpg"
+        }
+      ]
+    },
+    {
+      "word": "Antarctica",
+      "pos": "n.",
+      "zh": "南極大陸",
+      "day": 35,
+      "toeic_priority": 1,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 209.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 209.jpg"
+        }
+      ]
+    },
+    {
+      "word": "representative",
+      "pos": "n.",
+      "zh": "代表人",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 209.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 209.jpg"
+        }
+      ]
+    },
+    {
+      "word": "volunteer",
+      "pos": "n. / v.",
+      "zh": "自願參加者；自願參加",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 209.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 209.jpg"
+        }
+      ]
+    },
+    {
+      "word": "finding",
+      "pos": "n.",
+      "zh": "研究結果",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 209.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 209.jpg"
+        }
+      ]
+    },
+    {
+      "word": "migration",
+      "pos": "n.",
+      "zh": "遷徙",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 209.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 209.jpg"
+        }
+      ]
+    },
+    {
+      "word": "academic conference",
+      "pos": "phr.",
+      "zh": "學術會議",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 210.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 210.jpg"
+        }
+      ]
+    },
+    {
+      "word": "take part in",
+      "pos": "phr.",
+      "zh": "參加……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 210.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 210.jpg"
+        }
+      ]
+    },
+    {
+      "word": "concert tour",
+      "pos": "phr.",
+      "zh": "巡迴演唱會",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "overwhelming",
+      "pos": "adj.",
+      "zh": "壓倒性的；極大的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "response",
+      "pos": "n.",
+      "zh": "反應；回應",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "no longer",
+      "pos": "phr.",
+      "zh": "不再",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 214.jpg"
+        }
+      ]
+    },
+    {
+      "word": "hold",
+      "pos": "v.",
+      "zh": "舉行",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "step into",
+      "pos": "phr.",
+      "zh": "走進……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "audition room",
+      "pos": "phr.",
+      "zh": "試演室；試鏡室",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "vicinity",
+      "pos": "n.",
+      "zh": "附近；鄰近地區",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "choreographer",
+      "pos": "n.",
+      "zh": "編舞家",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "session",
+      "pos": "n.",
+      "zh": "活動的一段時間；場次",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "course",
+      "pos": "n.",
+      "zh": "過程",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "process",
+      "pos": "n.",
+      "zh": "程序",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "requirement",
+      "pos": "n.",
+      "zh": "要求事項",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "rent a venue",
+      "pos": "phr.",
+      "zh": "租用會場",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        }
+      ]
+    },
+    {
+      "word": "proceed",
+      "pos": "v.",
+      "zh": "前進；繼續進行；進行",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 211.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 211.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 214.jpg"
+        }
+      ]
+    },
+    {
+      "word": "release",
+      "pos": "v.",
+      "zh": "發售；發布",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "on the go",
+      "pos": "phr.",
+      "zh": "行動中；忙碌奔波時",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "tablet",
+      "pos": "n.",
+      "zh": "平板電腦",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "sleek",
+      "pos": "adj.",
+      "zh": "俐落的；流線型的",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "stylus",
+      "pos": "n.",
+      "zh": "觸控筆",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "partner with",
+      "pos": "phr.",
+      "zh": "和……合作",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        },
+        {
+          "photo": "預設資料夾 - 213.jpg"
+        }
+      ]
+    },
+    {
+      "word": "bag designer",
+      "pos": "phr.",
+      "zh": "包袋設計師",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "pouch",
+      "pos": "n.",
+      "zh": "收納包；小袋",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "limited edition",
+      "pos": "phr.",
+      "zh": "限定版",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "stamp",
+      "pos": "v.",
+      "zh": "打印；蓋印",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "serial number",
+      "pos": "phr.",
+      "zh": "序號",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "eager",
+      "pos": "adj.",
+      "zh": "渴望的；熱切的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "visual quality",
+      "pos": "phr.",
+      "zh": "視覺品質；畫質",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 212.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 212.jpg"
+        }
+      ]
+    },
+    {
+      "word": "stock",
+      "pos": "v.",
+      "zh": "進貨；備貨",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 213.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 213.jpg"
+        }
+      ]
+    },
+    {
+      "word": "store",
+      "pos": "n.",
+      "zh": "商店",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 213.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 213.jpg"
+        }
+      ]
+    },
+    {
+      "word": "initial",
+      "pos": "adj.",
+      "zh": "最初的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 213.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 213.jpg"
+        }
+      ]
+    },
+    {
+      "word": "run out",
+      "pos": "phr.",
+      "zh": "用完；耗盡",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 213.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 213.jpg"
+        }
+      ]
+    },
+    {
+      "word": "encourage",
+      "pos": "v.",
+      "zh": "鼓勵",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 213.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 213.jpg"
+        }
+      ]
+    },
+    {
+      "word": "accessory",
+      "pos": "n.",
+      "zh": "附件；飾品",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 213.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 213.jpg"
+        }
+      ]
+    },
+    {
+      "word": "series",
+      "pos": "n.",
+      "zh": "系列",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 214.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 214.jpg"
+        }
+      ]
+    },
+    {
+      "word": "appear",
+      "pos": "v.",
+      "zh": "出現",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 214.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 214.jpg"
+        }
+      ]
+    },
+    {
+      "word": "copyright owner",
+      "pos": "phr.",
+      "zh": "版權持有者",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 214.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 214.jpg"
+        }
+      ]
+    },
+    {
+      "word": "expect to pay",
+      "pos": "phr.",
+      "zh": "預期需支付",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 214.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 214.jpg"
+        }
+      ]
+    },
+    {
+      "word": "acknowledge",
+      "pos": "v.",
+      "zh": "對於……表示感謝",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 214.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 214.jpg"
+        }
+      ]
+    },
+    {
+      "word": "penalty",
+      "pos": "n.",
+      "zh": "罰金；懲罰",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 215.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 215.jpg"
+        }
+      ]
+    },
+    {
+      "word": "first edition",
+      "pos": "phr.",
+      "zh": "第一版",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 215.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 215.jpg"
+        }
+      ]
+    },
+    {
+      "word": "postal address",
+      "pos": "phr.",
+      "zh": "郵寄地址",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 215.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 215.jpg"
+        }
+      ]
+    },
+    {
+      "word": "restoration",
+      "pos": "n.",
+      "zh": "修復；恢復",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "effort",
+      "pos": "n.",
+      "zh": "努力；工作",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "elaborate",
+      "pos": "adj.",
+      "zh": "精心製作的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "memorial",
+      "pos": "adj.",
+      "zh": "紀念的",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "resident",
+      "pos": "n.",
+      "zh": "居民；居住者",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "wealthy",
+      "pos": "adj.",
+      "zh": "富有的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "industrialist",
+      "pos": "n.",
+      "zh": "工業家",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "factory",
+      "pos": "n.",
+      "zh": "工廠",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "fade",
+      "pos": "v.",
+      "zh": "褪色",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "oversee",
+      "pos": "v.",
+      "zh": "監督",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "architect",
+      "pos": "n.",
+      "zh": "建築師",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "adjacent",
+      "pos": "adj.",
+      "zh": "鄰近的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "early",
+      "pos": "adj.",
+      "zh": "早期的；早的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "monument",
+      "pos": "n.",
+      "zh": "紀念碑",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "found",
+      "pos": "v.",
+      "zh": "創立",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "serve as",
+      "pos": "phr.",
+      "zh": "擔任……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 216.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 216.jpg"
+        }
+      ]
+    },
+    {
+      "word": "pioneer",
+      "pos": "v.",
+      "zh": "開創；當先鋒",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 217.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 217.jpg"
+        }
+      ]
+    },
+    {
+      "word": "sculpture garden",
+      "pos": "phr.",
+      "zh": "雕塑花園",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 217.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 217.jpg"
+        }
+      ]
+    },
+    {
+      "word": "situate",
+      "pos": "v.",
+      "zh": "使……位於",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 217.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 217.jpg"
+        }
+      ]
+    },
+    {
+      "word": "access",
+      "pos": "n.",
+      "zh": "進入；利用",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 217.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 217.jpg"
+        }
+      ]
+    },
+    {
+      "word": "follow up",
+      "pos": "phr.",
+      "zh": "跟進",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 218.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 218.jpg"
+        }
+      ]
+    },
+    {
+      "word": "conclude negotiations",
+      "pos": "phr.",
+      "zh": "完成談判",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 218.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 218.jpg"
+        }
+      ]
+    },
+    {
+      "word": "work out",
+      "pos": "phr.",
+      "zh": "解決；商定",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 218.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 218.jpg"
+        }
+      ]
+    },
+    {
+      "word": "if so",
+      "pos": "phr.",
+      "zh": "如果是這樣",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 218.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 218.jpg"
+        }
+      ]
+    },
+    {
+      "word": "agreement",
+      "pos": "n.",
+      "zh": "合約；協議",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 218.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 218.jpg"
+        }
+      ]
+    },
+    {
+      "word": "finalize an agreement",
+      "pos": "phr.",
+      "zh": "對協議做最後定案；議定合約",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 218.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 218.jpg"
+        }
+      ]
+    },
+    {
+      "word": "send",
+      "pos": "v.",
+      "zh": "派遣；寄送",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 219.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 219.jpg"
+        }
+      ]
+    },
+    {
+      "word": "facility",
+      "pos": "n.",
+      "zh": "設施",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 219.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 219.jpg"
+        }
+      ]
+    },
+    {
+      "word": "take some time off",
+      "pos": "phr.",
+      "zh": "請假；休息一段時間",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 219.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 219.jpg"
+        }
+      ]
+    },
+    {
+      "word": "top-notch",
+      "pos": "adj.",
+      "zh": "頂尖的；一流的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "stainless steel",
+      "pos": "phr.",
+      "zh": "不鏽鋼",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "contemporary",
+      "pos": "adj.",
+      "zh": "當代的；現代的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "dispenser",
+      "pos": "n.",
+      "zh": "分配器；飲水機",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "placement",
+      "pos": "n.",
+      "zh": "配置；設置",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "water filter",
+      "pos": "phr.",
+      "zh": "淨水濾心",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "burdensome",
+      "pos": "adj.",
+      "zh": "累贅的；麻煩的",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "press conference",
+      "pos": "phr.",
+      "zh": "記者會",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "state-of-the-art",
+      "pos": "adj.",
+      "zh": "技術上最先進的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "storage drawer",
+      "pos": "phr.",
+      "zh": "儲物抽屜",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "match with",
+      "pos": "phr.",
+      "zh": "與……相配",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "hold off",
+      "pos": "phr.",
+      "zh": "暫緩決定或行動",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 220.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 220.jpg"
+        }
+      ]
+    },
+    {
+      "word": "lightweight",
+      "pos": "adj.",
+      "zh": "輕量的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 221.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 221.jpg"
+        }
+      ]
+    },
+    {
+      "word": "look at",
+      "pos": "phr.",
+      "zh": "看……；考慮……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 221.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 221.jpg"
+        }
+      ]
+    },
+    {
+      "word": "permanent",
+      "pos": "adj.",
+      "zh": "永久的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 222.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 222.jpg"
+        }
+      ]
+    },
+    {
+      "word": "voucher",
+      "pos": "n.",
+      "zh": "折價券；優惠券",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 222.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 222.jpg"
+        }
+      ]
+    },
+    {
+      "word": "recall",
+      "pos": "n.",
+      "zh": "召回有問題的產品",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 222.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 222.jpg"
+        }
+      ]
+    },
+    {
+      "word": "rent",
+      "pos": "n. / v.",
+      "zh": "房租；租金；租",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "occupy",
+      "pos": "v.",
+      "zh": "佔據；居住",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "conditional",
+      "pos": "adj.",
+      "zh": "以……為條件的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "on one's own",
+      "pos": "phr.",
+      "zh": "自行",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "enclosure",
+      "pos": "n.",
+      "zh": "附件",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "realtor",
+      "pos": "n.",
+      "zh": "不動產仲介",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "pursue",
+      "pos": "v.",
+      "zh": "追求",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "accommodate",
+      "pos": "v.",
+      "zh": "容納",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "take care of",
+      "pos": "phr.",
+      "zh": "照顧；處理",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "essential",
+      "pos": "adj.",
+      "zh": "必要的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "ground floor",
+      "pos": "phr.",
+      "zh": "地面層；一樓",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "past month",
+      "pos": "phr.",
+      "zh": "過去一個月",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "fully furnished",
+      "pos": "phr.",
+      "zh": "配置完整家具的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 223.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 223.jpg"
+        }
+      ]
+    },
+    {
+      "word": "more than willing",
+      "pos": "phr.",
+      "zh": "非常願意",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 224.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 224.jpg"
+        }
+      ]
+    },
+    {
+      "word": "at full strength",
+      "pos": "phr.",
+      "zh": "全員出動；全力以赴",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 224.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 224.jpg"
+        }
+      ]
+    },
+    {
+      "word": "without doubt",
+      "pos": "phr.",
+      "zh": "毫不懷疑",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 224.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 224.jpg"
+        }
+      ]
+    },
+    {
+      "word": "on good terms",
+      "pos": "phr.",
+      "zh": "關係良好",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 224.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 224.jpg"
+        }
+      ]
+    },
+    {
+      "word": "accessible",
+      "pos": "adj.",
+      "zh": "容易到達的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 224.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 224.jpg"
+        }
+      ]
+    },
+    {
+      "word": "unit",
+      "pos": "n.",
+      "zh": "單位；裝置",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 224.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 224.jpg"
+        }
+      ]
+    },
+    {
+      "word": "culinary",
+      "pos": "adj.",
+      "zh": "烹飪的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 225.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 225.jpg"
+        }
+      ]
+    },
+    {
+      "word": "just around the corner",
+      "pos": "phr.",
+      "zh": "就在附近；即將到來",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 225.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 225.jpg"
+        }
+      ]
+    },
+    {
+      "word": "stall",
+      "pos": "n.",
+      "zh": "攤販；攤位",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 225.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 225.jpg"
+        }
+      ]
+    },
+    {
+      "word": "aisle",
+      "pos": "n.",
+      "zh": "走道",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 225.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 225.jpg"
+        }
+      ]
+    },
+    {
+      "word": "prevent",
+      "pos": "v.",
+      "zh": "妨礙；防止",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 225.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 225.jpg"
+        }
+      ]
+    },
+    {
+      "word": "equip",
+      "pos": "v.",
+      "zh": "使……配備",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 225.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 225.jpg"
+        }
+      ]
+    },
+    {
+      "word": "specialty",
+      "pos": "n.",
+      "zh": "特產；特色產品",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 225.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 225.jpg"
+        }
+      ]
+    },
+    {
+      "word": "split up into",
+      "pos": "phr.",
+      "zh": "分成……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 226.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 226.jpg"
+        }
+      ]
+    },
+    {
+      "word": "complimentary",
+      "pos": "adj.",
+      "zh": "免費附贈的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 226.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 226.jpg"
+        }
+      ]
+    },
+    {
+      "word": "initiative",
+      "pos": "n.",
+      "zh": "倡議；計畫",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "subsidize",
+      "pos": "v.",
+      "zh": "補助",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "residence",
+      "pos": "n.",
+      "zh": "住宅；住址",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "rebate",
+      "pos": "n.",
+      "zh": "部分退款",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "unusually",
+      "pos": "adv.",
+      "zh": "不尋常地；異常地",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "precipitation",
+      "pos": "n.",
+      "zh": "降水量",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "soar",
+      "pos": "v.",
+      "zh": "高漲",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "cut down on",
+      "pos": "phr.",
+      "zh": "減少……",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "utility bill",
+      "pos": "phr.",
+      "zh": "公用事業帳單",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "subsidy",
+      "pos": "n.",
+      "zh": "補助金",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 227.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 227.jpg"
+        }
+      ]
+    },
+    {
+      "word": "offer a rebate",
+      "pos": "phr.",
+      "zh": "提供部分退款",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 228.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 228.jpg"
+        }
+      ]
+    },
+    {
+      "word": "reimburse",
+      "pos": "v.",
+      "zh": "退還；償還",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 228.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 228.jpg"
+        }
+      ]
+    },
+    {
+      "word": "municipal",
+      "pos": "adj.",
+      "zh": "市的；市政的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 228.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 228.jpg"
+        }
+      ]
+    },
+    {
+      "word": "budget committee",
+      "pos": "phr.",
+      "zh": "預算委員會",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 228.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 228.jpg"
+        }
+      ]
+    },
+    {
+      "word": "filtration",
+      "pos": "n.",
+      "zh": "過濾",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 228.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 228.jpg"
+        }
+      ]
+    },
+    {
+      "word": "affiliated with",
+      "pos": "phr.",
+      "zh": "與……合作或有關聯的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 228.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 228.jpg"
+        }
+      ]
+    },
+    {
+      "word": "souvenir",
+      "pos": "n.",
+      "zh": "紀念品",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 229.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 229.jpg"
+        }
+      ]
+    },
+    {
+      "word": "century",
+      "pos": "n.",
+      "zh": "世紀；一百年",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 229.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 229.jpg"
+        }
+      ]
+    },
+    {
+      "word": "compile",
+      "pos": "v.",
+      "zh": "編寫；編輯",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 229.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 229.jpg"
+        }
+      ]
+    },
+    {
+      "word": "authentic",
+      "pos": "adj.",
+      "zh": "真正的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 229.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 229.jpg"
+        }
+      ]
+    },
+    {
+      "word": "one-of-a-kind",
+      "pos": "adj.",
+      "zh": "獨一無二的",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 229.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 229.jpg"
+        }
+      ]
+    },
+    {
+      "word": "offering",
+      "pos": "n.",
+      "zh": "提供的東西；銷售的產品",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 229.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 229.jpg"
+        }
+      ]
+    },
+    {
+      "word": "dye",
+      "pos": "n. / v.",
+      "zh": "染料；染色",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 229.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 229.jpg"
+        }
+      ]
+    },
+    {
+      "word": "preserve",
+      "pos": "v.",
+      "zh": "保存",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 229.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 229.jpg"
+        }
+      ]
+    },
+    {
+      "word": "diagram",
+      "pos": "n.",
+      "zh": "圖表；圖形",
+      "day": 35,
+      "toeic_priority": 3,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 230.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 230.jpg"
+        }
+      ]
+    },
+    {
+      "word": "counter",
+      "pos": "n.",
+      "zh": "計數器",
+      "day": 35,
+      "toeic_priority": 2,
+      "source": "reading-test2",
+      "source_label": "閱讀 Test 2",
+      "source_photo": "預設資料夾 - 230.jpg",
+      "source_locations": [
+        {
+          "photo": "預設資料夾 - 230.jpg"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "file": "預設資料夾 - 187.jpg",
+      "sha256": "a2f0c5495e56fd313b6a01c9b7ba7eb6ed6a617c410e7363894fb8b331f62dae",
+      "reviewed": true,
+      "highlight_entries": [
+        "among",
+        "historic house",
+        "director",
+        "executive",
+        "tenant",
+        "lease",
+        "proprietor",
+        "move out"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 188.jpg",
+      "sha256": "e09f1e85edd4d9084a9570ac6379c8864fff1d23dd09858cd2f931c769a7c2f3",
+      "reviewed": true,
+      "highlight_entries": [
+        "graduate at the top of one's class",
+        "prestigious",
+        "practical",
+        "deliberate",
+        "supplemental",
+        "compare",
+        "tile",
+        "harm",
+        "reveal",
+        "in a smooth manner",
+        "regular",
+        "regularity",
+        "publicity",
+        "produce",
+        "approve of",
+        "point out",
+        "result from",
+        "campaign"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 189.jpg",
+      "sha256": "c4be8763d00ed46866f88c2291b1ebe872ced48e851b734401f21337404fc0db",
+      "reviewed": true,
+      "highlight_entries": [
+        "recruit",
+        "be entitled to",
+        "provided that",
+        "as though",
+        "along with",
+        "except for",
+        "full refund",
+        "in the coming year",
+        "up to",
+        "weekly hours",
+        "beneficial"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 190.jpg",
+      "sha256": "508f42627a9f5c86fd59fbaac260d78b9e633eea2dc0ea8c7aee1314c8d8aa2a",
+      "reviewed": true,
+      "highlight_entries": [
+        "conventional",
+        "habitual",
+        "defective",
+        "appropriate",
+        "innovative",
+        "house paint",
+        "resist",
+        "resistant",
+        "resistant to",
+        "resistance",
+        "awkwardly",
+        "silently",
+        "solidly",
+        "intended"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 191.jpg",
+      "sha256": "1b8a94c1a9b6fb469ac0969434eacaf164b9a57a8a0865b3f8d9cf4dddd09eec",
+      "reviewed": true,
+      "highlight_entries": [
+        "wide",
+        "widen",
+        "be widely known",
+        "clue",
+        "be seated",
+        "immediately",
+        "upon",
+        "colleague"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 192.jpg",
+      "sha256": "d96a3f8e29e0c24816b505b5521603ae6ae785a950678f98b37cbed39c0a0c7f",
+      "reviewed": true,
+      "highlight_entries": [
+        "disconnect",
+        "designate",
+        "legally",
+        "party",
+        "editor-in-chief",
+        "readership",
+        "expand",
+        "conserve",
+        "production",
+        "photocopy",
+        "limitation",
+        "limit",
+        "place a limit on",
+        "limitless"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 193.jpg",
+      "sha256": "a7f21201c409c6a05f55b1dd3de4de93505d5dd6cd76e1eb40b77886ca90d6d1",
+      "reviewed": true,
+      "highlight_entries": [
+        "be obligated to",
+        "penalize",
+        "anticipate",
+        "begin in a month",
+        "proposal"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 194.jpg",
+      "sha256": "7eca9ec75be9de9cc623aad93d7866e14b222fa6b0c87833bc41baa3c28761d5",
+      "reviewed": true,
+      "highlight_entries": [
+        "scientific achievement",
+        "award",
+        "species",
+        "dedication",
+        "identification",
+        "work all night",
+        "diligently",
+        "entirely",
+        "workplace injury",
+        "injury",
+        "in compensation for",
+        "on behalf of",
+        "to the extent of",
+        "in preference to",
+        "fleece jacket",
+        "harsh",
+        "improvement",
+        "attraction",
+        "occupation",
+        "fleece"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 195.jpg",
+      "sha256": "c4d018400fc4930199598590bc2ccd1a900dc6bf6b427f29265164a2dc30e149",
+      "reviewed": true,
+      "highlight_entries": [
+        "ribbon-cutting",
+        "ceremony",
+        "take place",
+        "over the coming years",
+        "fulfill",
+        "mayor",
+        "campaign promise",
+        "recreational",
+        "in large numbers",
+        "thank",
+        "rather"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 196.jpg",
+      "sha256": "36de0e3fa4c80231b69df4fea25c08b91dcbb63e87b21abf9b597de2effda2b8",
+      "reviewed": true,
+      "highlight_entries": [
+        "rather",
+        "enough",
+        "so far",
+        "right",
+        "celebrity",
+        "present"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 197.jpg",
+      "sha256": "313494bf89f20b159e9fdd5df5e8748595b148185f4f722ba86890fa650b78df",
+      "reviewed": true,
+      "highlight_entries": [
+        "round-trip",
+        "domestic",
+        "qualify for",
+        "platinum-level membership",
+        "lounge",
+        "accessible to",
+        "along with",
+        "access code",
+        "keep track of"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 198.jpg",
+      "sha256": "b849baeb3e817c75e57cd30e9b6954530f0554dd7f74dfa54011029235609f5b",
+      "reviewed": true,
+      "highlight_entries": [
+        "award",
+        "praise",
+        "admire",
+        "elevate",
+        "exclusive",
+        "necessary",
+        "residual",
+        "mutual",
+        "renew",
+        "destination",
+        "convenient",
+        "acquisition"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 199.jpg",
+      "sha256": "9da1d50ce114012f76619a8abc07d3b52bc3d0d479f6b5fbb1b246cdada696ee",
+      "reviewed": true,
+      "highlight_entries": [
+        "boutique",
+        "stop by",
+        "try some samples",
+        "fragrance",
+        "founder",
+        "shift",
+        "perfume"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 200.jpg",
+      "sha256": "1a92a17f1df2455bc2e8bbaa8dc0ee7a9df2a66def050db5ce24935dfa469b3c",
+      "reviewed": true,
+      "highlight_entries": [
+        "in business",
+        "out of",
+        "out of business",
+        "check"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 201.jpg",
+      "sha256": "78bf312f41e8a0c2d958989e0ead88d967bc3e1a88b5de2328dcfcc780fc6071",
+      "reviewed": true,
+      "highlight_entries": [
+        "struggle",
+        "entrepreneur",
+        "file",
+        "tax form",
+        "prominent",
+        "costly",
+        "testimonial"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 202.jpg",
+      "sha256": "a4a1d6633b410b9e1dea0603ca72697fb7147fedeb24fb9f7c587e594f50040c",
+      "reviewed": true,
+      "highlight_entries": [
+        "however",
+        "barely",
+        "inquiry",
+        "balance an account",
+        "promptly"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 203.jpg",
+      "sha256": "086322ce6c3cf84d2ccae0a179f7d071c2c86563e4e1811543c41355c78c3575",
+      "reviewed": true,
+      "highlight_entries": [
+        "special offer",
+        "small",
+        "chat dialogue",
+        "prompt",
+        "stylish",
+        "offer",
+        "get off",
+        "outlet"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 204.jpg",
+      "sha256": "f2494e3c4c97175d89e4374f46e76898db57d2a4f0ebf8d49b3962945e788c54",
+      "reviewed": true,
+      "highlight_entries": [
+        "outlet",
+        "branch",
+        "fast",
+        "prompt",
+        "open a chat dialogue"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 205.jpg",
+      "sha256": "9cbbd5eea71dc7b5cd97b0a5f1dce6b26f1eb5938c1d68d50e185da97e5c1ade",
+      "reviewed": true,
+      "highlight_entries": [
+        "go on",
+        "for a while",
+        "pick up",
+        "development",
+        "look up",
+        "in about ten minutes"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 206.jpg",
+      "sha256": "ee21ca35ea7dd40ca9202d22781c2af4c37918424be95a94de33a5fa3f5f0206",
+      "reviewed": true,
+      "highlight_entries": [
+        "conduct",
+        "tourism bureau",
+        "surrounding",
+        "ski lodge",
+        "meteorologist",
+        "powdery snow",
+        "refer to",
+        "record-breaking",
+        "skyrocket",
+        "lodge",
+        "boost",
+        "boom",
+        "draw",
+        "year-round",
+        "engage in"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 207.jpg",
+      "sha256": "2b5a182d389ffbe7ccaf3161501e7bb510af9ffdf519d7520b71f9a04b307b4f",
+      "reviewed": true,
+      "highlight_entries": [
+        "publication",
+        "issue",
+        "one year",
+        "exclusively",
+        "discontinued",
+        "have access to",
+        "grow in popularity",
+        "put out",
+        "founding",
+        "switch over to",
+        "medium",
+        "last year"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 208.jpg",
+      "sha256": "3feed3719c5e207829c2760edecff6cb7f4335f81161b6848d1504b924ac6438",
+      "reviewed": true,
+      "highlight_entries": [
+        "suggest",
+        "print issue",
+        "feature",
+        "content",
+        "newsstand"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 209.jpg",
+      "sha256": "0e7416255d8d819899c8f20899490b3bb820262fc911be42f1f9ce8d433dc11a",
+      "reviewed": true,
+      "highlight_entries": [
+        "conservation",
+        "reach out to",
+        "institute",
+        "penguin",
+        "Antarctica",
+        "representative",
+        "volunteer",
+        "finding",
+        "migration"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 210.jpg",
+      "sha256": "75b7b22b997a265f509a999b242e8f63fc2ce2a8690a5e083dad595cffe08f0c",
+      "reviewed": true,
+      "highlight_entries": [
+        "academic conference",
+        "take part in"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 211.jpg",
+      "sha256": "5faddf2a66816e57e6c60e80b87b8a32c532dc2f5f77b800af04681f20c04fcc",
+      "reviewed": true,
+      "highlight_entries": [
+        "concert tour",
+        "overwhelming",
+        "response",
+        "no longer",
+        "hold",
+        "step into",
+        "audition room",
+        "vicinity",
+        "choreographer",
+        "session",
+        "course",
+        "process",
+        "requirement",
+        "rent a venue",
+        "proceed"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 212.jpg",
+      "sha256": "f03b3b09848236e2fec8684993cc8c470454d54072f8fc153a998f88f667e52a",
+      "reviewed": true,
+      "highlight_entries": [
+        "release",
+        "on the go",
+        "tablet",
+        "sleek",
+        "stylus",
+        "partner with",
+        "bag designer",
+        "pouch",
+        "limited edition",
+        "stamp",
+        "serial number",
+        "eager",
+        "visual quality"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 213.jpg",
+      "sha256": "ef202a8475962abd71b050cd327087cbe037afa5fdad9101f580d7cbfecf2ab7",
+      "reviewed": true,
+      "highlight_entries": [
+        "partner with",
+        "stock",
+        "store",
+        "initial",
+        "run out",
+        "encourage",
+        "accessory"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 214.jpg",
+      "sha256": "5a6b74f652629a4636a410377c74f4059d542247424ab7f64f0686e4617daa20",
+      "reviewed": true,
+      "highlight_entries": [
+        "series",
+        "appear",
+        "copyright owner",
+        "proceed",
+        "expect to pay",
+        "no longer",
+        "dedication",
+        "acknowledge"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 215.jpg",
+      "sha256": "f638e562dc182a3563fac8b823b4d2fba76ac4e925cf705fa338129aa9027637",
+      "reviewed": true,
+      "highlight_entries": [
+        "penalty",
+        "first edition",
+        "postal address"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 216.jpg",
+      "sha256": "0af299a8c790b35441959e3532149ad22eae3592343899fd9cde5fdc218c06c5",
+      "reviewed": true,
+      "highlight_entries": [
+        "restoration",
+        "effort",
+        "elaborate",
+        "memorial",
+        "resident",
+        "wealthy",
+        "industrialist",
+        "factory",
+        "fade",
+        "oversee",
+        "architect",
+        "adjacent",
+        "early",
+        "monument",
+        "found",
+        "serve as"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 217.jpg",
+      "sha256": "7a6cec7e4fc4df33f4718be3939da9bea45e51cba8334bd614361ebbcdd1ca00",
+      "reviewed": true,
+      "highlight_entries": [
+        "pioneer",
+        "sculpture garden",
+        "situate",
+        "access"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 218.jpg",
+      "sha256": "617ef949c6c5cccfda8e9e4c476deb88d132cec57da246a5b1d7d0d1297f57cc",
+      "reviewed": true,
+      "highlight_entries": [
+        "follow up",
+        "conclude negotiations",
+        "work out",
+        "if so",
+        "agreement",
+        "finalize an agreement",
+        "executive",
+        "renew"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 219.jpg",
+      "sha256": "c6bff85928bcf178182788fdf9b98439098dbea15d0810774a54a6093851d557",
+      "reviewed": true,
+      "highlight_entries": [
+        "send",
+        "facility",
+        "take some time off"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 220.jpg",
+      "sha256": "5b39adf3eaa5908d4472df5f4baa8fb53816f322dce2e47605f65fee592ed62e",
+      "reviewed": true,
+      "highlight_entries": [
+        "top-notch",
+        "stainless steel",
+        "contemporary",
+        "dispenser",
+        "placement",
+        "water filter",
+        "burdensome",
+        "press conference",
+        "state-of-the-art",
+        "storage drawer",
+        "produce",
+        "match with",
+        "convenient",
+        "hold off"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 221.jpg",
+      "sha256": "3e349bb6d5fd110d0f1115c8e88cd575e108768044ca8e66e1f6868a0df67f82",
+      "reviewed": true,
+      "highlight_entries": [
+        "lightweight",
+        "look at"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 222.jpg",
+      "sha256": "2c4372995785b15e68da362768c82e42b4084dc775eae851095a6f2e9dccde6a",
+      "reviewed": true,
+      "highlight_entries": [
+        "permanent",
+        "voucher",
+        "recall"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 223.jpg",
+      "sha256": "37dca1305c4e87b10f513da7aa4bac1b66b9d7f582935bab638d8c016e06a0f8",
+      "reviewed": true,
+      "highlight_entries": [
+        "rent",
+        "occupy",
+        "conditional",
+        "on one's own",
+        "enclosure",
+        "realtor",
+        "pursue",
+        "accommodate",
+        "take care of",
+        "essential",
+        "present",
+        "ground floor",
+        "past month",
+        "fully furnished"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 224.jpg",
+      "sha256": "627862280d4e6603a3a77469514f914ed5c22222db47d3a27387a8e24106373e",
+      "reviewed": true,
+      "highlight_entries": [
+        "more than willing",
+        "at full strength",
+        "without doubt",
+        "on good terms",
+        "accessible",
+        "unit"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 225.jpg",
+      "sha256": "e41c0163d35ed11dccd0fc467c0cd6e9cab874b0d9a4e679cbd05be5ece3f5c6",
+      "reviewed": true,
+      "highlight_entries": [
+        "culinary",
+        "just around the corner",
+        "stall",
+        "aisle",
+        "prevent",
+        "equip",
+        "specialty"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 226.jpg",
+      "sha256": "4aa7abe9c4f7d7e586bfbaf89cf3bfa82180cda00fe9f87a30cb71e192bc21fe",
+      "reviewed": true,
+      "highlight_entries": [
+        "widen",
+        "split up into",
+        "complimentary"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 227.jpg",
+      "sha256": "df8ebd746d4009d772fb64d55abf978b5b049c74cc015b2941a8dc00df62dda6",
+      "reviewed": true,
+      "highlight_entries": [
+        "initiative",
+        "subsidize",
+        "residence",
+        "rebate",
+        "unusually",
+        "precipitation",
+        "soar",
+        "conserve",
+        "cut down on",
+        "utility bill",
+        "subsidy"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 228.jpg",
+      "sha256": "4f514df7f27adeed45bae4260cd502d71671ada284b5b1fa73e1189686dc6b6f",
+      "reviewed": true,
+      "highlight_entries": [
+        "offer a rebate",
+        "reimburse",
+        "municipal",
+        "budget committee",
+        "filtration",
+        "affiliated with"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 229.jpg",
+      "sha256": "a1eb4d385d111b8668bc735e4dfad0160d77fa5b10241d5d30d263aa05160ba5",
+      "reviewed": true,
+      "highlight_entries": [
+        "souvenir",
+        "century",
+        "compile",
+        "authentic",
+        "one-of-a-kind",
+        "offering",
+        "dye",
+        "preserve"
+      ]
+    },
+    {
+      "file": "預設資料夾 - 230.jpg",
+      "sha256": "4af39dec8c6ed8b27e5982555e36e6765a6f53a96322133b74e909f4821e1786",
+      "reviewed": true,
+      "highlight_entries": [
+        "diagram",
+        "counter"
+      ]
+    }
+  ],
+  "normalization_notes": [
+    "依黃色標記收錄單字與完整搭配；排除題號、品牌／人名／作品名及純文法解說。",
+    "動詞變化形與一般複數整理為原形；固定搭配保留自然的形式。",
+    "同 Test 相同英文合併詞性、中文與照片來源；跨 Test 分開計算。",
+    "premise 的房屋／場地義校正為 premises；保留圖片為來源。",
+    "星級為多益複習優先度的情境評估，非官方出題頻率統計。",
+    "分類碼依匯入順序固定配置，不代表 Test 號；介面依 Test 號排序，保留既有紀錄。"
+  ]
+}

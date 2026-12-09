@@ -23,3 +23,9 @@ reading-test6.json 記錄照片 SHA-256、詞彙、詞性、中文與題號。so
 
 ## Day 單字來源拆分（2026-12-06）
 基礎單字 837 筆、補充單字 1,219 筆。day-sources.json 保存來源對照；WORDS 的 source 分別為 day-basic、day-supplement，source_label 顯示「基礎單字 Day N」「補充單字 Day N」。所有既有 day|word 識別碼保持不變，作答、續答、字義覆寫與星級不需遷移，也不複製成績。來源選單保留基礎、補充、閱讀與全部來源；舊 days 範圍設定改為 basic，保留 Day 區間與題數。basic、supplement 可分開抽題。未來新增 Day 詞彙需同時標記正確來源，勿以資料夾名稱推測既有紀錄的新識別碼。
+
+## 閱讀 Test 1～3（2026-12-10）
+- `word/國際學村閱讀題庫/Test 1/`：45 張照片、375 個單字與片語。內部分類 34、來源 reading-test1；來源清單 reading-test1.json。
+- `word/國際學村閱讀題庫/Test 2/`：44 張照片、358 個單字與片語。內部分類 35、來源 reading-test2；來源清單 reading-test2.json。
+- `word/國際學村閱讀題庫/Test 3/`：33 張照片、259 個單字與片語。內部分類 36、來源 reading-test3；來源清單 reading-test3.json。
+介面依 Test 號排序；Test 6～8 的既有分類碼不變。所有新增資料內嵌 WORDS，不新增 Supabase 資料表。
